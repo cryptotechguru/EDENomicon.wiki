@@ -16,4 +16,4 @@ You may change your vote at any time before the deadline.
 
 | Vote | Status | Summary | Result |
 | ---: | ------ | ------- | ------ |
-| [[Vote 1 ]] | open | Select a new theme for the site | TBD |
+| [[Vote 1 ]] | closed| Select a new theme for the site | [Cayman](https://pages-themes.github.io/cayman)|
