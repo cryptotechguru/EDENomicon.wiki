@@ -25,11 +25,27 @@ Notarizing product claims generates multiple benefits:
 * Name of Organization:
 * State or zipcode:
 
-* What is your organization role in the supply chain (tweet-size)?
+* What is your organization's role in the supply chain?
 
-* Describe your main product (product to be used in pilot) in 250 chars or less (tweet-size):
+Options: 
+-Licensed Nursery
+-Licensed Cultivator
+-Licensed Processor
+-Licensed Manufacturer of:
+---Extracts/Concentrates
+---Edibles
+---Topicals, lotions and beauty/hygiene products
+---Other: (add detail)
+-Licensed Distribution
+-Licensed Dispensary
 
-* What differentiates your product from similar offerings in the industry? (tweet-size)
+* Describe your main product (product to be used in pilot): (250 characters or less)
+
+* What differentiates your product from similar offerings? (250 characters or less)
+
+*Where was the product produced?
+
+*Where is it available?
 
 * What else would you want your customers to know about your product?
 
