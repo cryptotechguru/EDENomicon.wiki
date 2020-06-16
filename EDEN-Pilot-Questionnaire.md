@@ -22,9 +22,11 @@ Notarizing product claims generates multiple benefits:
 
 ## Questionnaire:
 
-1. Name of Organization:
-2. State or zipcode:
-3. What is your organization's role in the supply chain?
+1. What is your Name: 
+2. email address: 
+3. Name of Organization:
+4. State or zipcode:
+5. What is your organization's role in the supply chain?
   - Licensed Nursery
   - Licensed Cultivator
   - Licensed Processor
@@ -35,13 +37,13 @@ Notarizing product claims generates multiple benefits:
     - Other: (add detail)
   - Licensed Distribution
   - Licensed Dispensary
-4. Describe your main product (product to be used in pilot): (250 characters or less)
-5. What types of information do you collect or do you think is relevant when selecting cannabis? (250 characters or less)
-6. Where was the product produced?
-7. Where is it available?
-8. Are there any types of certification that are relevant to your product?
-9. Who are your key business partners with whom you currently exchange product or information? (ex: wholesellers, labs, research organizations, etc.)
-10. Please list any supply chain partners that may want to join the EDA and our network?
-11. How do you currently assess or receive feedback from the end-consumer regarding their experience with your product?
-12. What end-consumer information would your want in order to make changes/improvements to your product or production process? (demographics, consumer preferences, health results, etc.)
-13. Your feedback is welcome! Any other comments that may help our project?
+6. Describe your main product (product to be used in pilot): (250 characters or less)
+7. What types of information do you collect or do you think is relevant when selecting cannabis? (250 characters or less)
+8. Where was the product produced?
+9. Where is it available?
+10. Are there any types of certification that are relevant to your product?
+11. Who are your key business partners with whom you currently exchange product or information? (ex: wholesellers, labs, research organizations, etc.)
+12. Please list any supply chain partners that may want to join the EDA and our network?
+13. How do you currently assess or receive feedback from the end-consumer regarding their experience with your product?
+14. What end-consumer information would your want in order to make changes/improvements to your product or production process? (demographics, consumer preferences, health results, etc.)
+15. Your feedback is welcome! Any other comments that may help our project?
