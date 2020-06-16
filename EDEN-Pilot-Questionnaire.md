@@ -22,10 +22,9 @@ Notarizing product claims generates multiple benefits:
 
 ## Questionnaire:
 
-* Name of Organization:
-* State or zipcode:
-
-* What is your organization's role in the supply chain?
+1. Name of Organization:
+2. State or zipcode:
+3. What is your organization's role in the supply chain?
   - Licensed Nursery
   - Licensed Cultivator
   - Licensed Processor
@@ -36,18 +35,13 @@ Notarizing product claims generates multiple benefits:
     - Other: (add detail)
   - Licensed Distribution
   - Licensed Dispensary
-
-* Describe your main product (product to be used in pilot): (250 characters or less)
-
-* What differentiates your product from similar offerings? (250 characters or less)
-
-* Where was the product produced?
-
-* Where is it available?
-
-* What else would you want your customers to know about your product?
-
-* Please list other EDA pilot participants you do business with:
-This will allow us to link multiple participants with a product history identifier. For example: a grower sends a batch of product to a lab.
-
-* Do you have supply chain partners you would like to introduce to the EDA and to our network?
+4. Describe your main product (product to be used in pilot): (250 characters or less)
+5. What types of information do you collect or do you think is relevant when selecting cannabis? (250 characters or less)
+6. Where was the product produced?
+7. Where is it available?
+8. Are there any types of certification that are relevant to your product?
+9. Who are your key business partners with whom you currently exchange product or information? (ex: wholesellers, labs, research organizations, etc.)
+10. Please list any supply chain partners that may want to join the EDA and our network?
+11. How do you currently assess or receive feedback from the end-consumer regarding their experience with your product?
+12. What end-consumer information would your want in order to make changes/improvements to your product or production process? (demographics, consumer preferences, health results, etc.)
+13. Your feedback is welcome! Any other comments that may help our project?
