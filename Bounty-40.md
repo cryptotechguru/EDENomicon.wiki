@@ -2,7 +2,7 @@
 
 Issue link: (https://github.com/cryptotechguru/EDENomicon/issues/40)
 
-## Bounty Stage: Triage
+## Bounty Stage: Proposed
 
 ## Roles
 
@@ -25,10 +25,10 @@ Bounty payment by Filecoin Foundation will be approved by the Assigned Treasurer
 
 The following **Active Players** are involved in the creation of this deliverable:
 
-| Active Player | Active Hours | Proportional Share | Preferred Currency | Payment Value |
-|---------------|:------------:|:------------------:|:------------------:|--------------:|
-| @flaxscrip    | 20           | 40%                | FIL                | 1,800USD      |
-| @macterra     | 10           | 20%                | FIL                |   900USD      |
-| @aiggdev      | 20           | 40%                | FIL                | 1,800USD      |
+| Active Player | Active Hours | Proportional Share | Preferred Currency | Payment Value | Payment Address | 
+|---------------|:------------:|:------------------:|:------------------:|--------------:|-----------------|
+| @flaxscrip    | 20           | 40%                | FIL                | 1,800USD      | f152dvi54m65z3rz6zy7t4nfegm3sulotap5hhkgy |
+| @macterra     | 10           | 20%                | FIL                |   900USD      | f1b6m7jqinmlt7m7wi6gz3jvtrirz5utjlahwkcta |
+| @aiggdev      | 20           | 40%                | FIL                | 1,800USD      | f1ppnigcbjy273lwodloi7oimhqw4pkbutj722wfq |
 
 
