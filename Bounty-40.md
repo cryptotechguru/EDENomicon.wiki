@@ -2,7 +2,7 @@
 
 Issue link: (https://github.com/cryptotechguru/EDENomicon/issues/40)
 
-## Bounty Stage: Proposed
+## Bounty Stage: Completed
 
 ## Roles
 
