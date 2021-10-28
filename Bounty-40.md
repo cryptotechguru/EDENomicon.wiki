@@ -2,18 +2,18 @@
 
 Issue link: (https://github.com/cryptotechguru/EDENomicon/issues/40)
 
-## Bounty Stage: Pre-Triage
+## Bounty Stage: Triage
 
 ## Roles
 
 * **Lead Gatekeeper:** @macterra
 * **Lead Keymaster:** @flaxscrip
-* **Assigned Treasurer:** @realChainLife (to be confirmed)
+* **Assigned Treasurer:** @realChainLife 
 * **Associated Project:** (https://nomicon.edenprotocol.io/Projects/Metatron_Protocol_Launch/)
 
 ## Requirements
 
-Complete delivery of Nomicon Collaboration Space as defined in the Issue linked above.
+Complete delivery of Nomicon Collaboration Space as defined in the Issue linked above. This Collaboration Space provides open traceability of all decisions and activities related to this project. The Nomicon also serves as a "Quality Manual" available to anyone wanting to audit the project and its current status.
 
 ## Estimates & Funding
 
