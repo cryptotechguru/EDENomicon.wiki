@@ -4,6 +4,9 @@ Issue link: (https://github.com/cryptotechguru/EDENomicon/issues/39)
 
 ## Bounty Stage: Completed
 
+## DELIVERABLE: (https://github.com/cryptotechguru/metatron)
+The [Metatron Repository](https://github.com/cryptotechguru/metatron) is now published with proper licensing, readme, code cleanup, and standardized repository profile. 
+
 ## Roles
 
 * **Lead Gatekeeper:** @flaxscrip
