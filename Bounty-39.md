@@ -20,7 +20,7 @@ Complete delivery of Metatron Github Repository as defined in the Issue linked a
 
 ## Estimates & Funding
 
-Deliverable is valued at 1/16th of overall 72,000USD budget: 4,500USD or equivalent market exchange value in FIL at the time of bounty payment.
+Deliverable is valued at 1/12th of overall 72,000USD budget: 6,000USD or equivalent market exchange value in FIL at the time of bounty payment.
 
 Bounty payment by Filecoin Foundation will be approved by the Assigned Treasurer once the Bounty reaches Completed status.
 
