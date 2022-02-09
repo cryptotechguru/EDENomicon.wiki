@@ -25,10 +25,10 @@ Bounty payment by Filecoin Foundation will be approved by the Assigned Treasurer
 
 The following **Active Players** participated in the creation of this deliverable:
 
-| Active Player | Active Hours | Proportional Share | Preferred Currency | Payment Value |
-|---------------|:------------:|:------------------:|:------------------:|--------------:|
-| @flaxscrip    | 20           | 40%                | FIL                | 1,800USD      |
-| @macterra     | 10           | 20%                | FIL                |   900USD      |
-| @aiggdev      | 20           | 40%                | FIL                | 1,800USD      |
+| Active Player | Proportional Share | Preferred Currency | Payment Value |
+|---------------|:------------------:|:------------------:|--------------:|
+| @flaxscrip    | 1/3                | FIL                | 2,000USD      |
+| @macterra     | 1/3                | FIL                | 2,000USD      |
+| @aiggdev      | 1/3                | FIL                | 2,000USD      |
 
 
