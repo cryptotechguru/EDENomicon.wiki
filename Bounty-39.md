@@ -2,7 +2,7 @@
 
 Issue link: (https://github.com/cryptotechguru/EDENomicon/issues/39)
 
-## Bounty Stage: Pre-Triage
+## Bounty Stage: In-Review
 
 ## Roles
 
