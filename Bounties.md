@@ -8,14 +8,6 @@ These bounties are currently pre-assigned to specific resources, but the same me
 
 ## Bounties in Preparation
 
-* [Issue #39](https://github.com/cryptotechguru/EDENomicon/issues/39): Prepare Metatron Github Repository - [[Bounty-39]] 
-
-* [Issue #40](https://github.com/cryptotechguru/EDENomicon/issues/40): Nomicon Collaboration Space - [[Bounty-40]]
-
-* [Issue #41](https://github.com/cryptotechguru/EDENomicon/issues/41): Filecoin Use Cases and Designs - [[Bounty-41]]
-
-* [Issue #42](https://github.com/cryptotechguru/EDENomicon/issues/42): Development Environments - [[Bounty-42]]
-
 * [Issue #43](https://github.com/cryptotechguru/EDENomicon/issues/43): Metatron Documentation - [[Bounty-43]]
 
 * [Issue #44](https://github.com/cryptotechguru/EDENomicon/issues/44): Metatron Protocol RC1 - [[Bounty-44]]
@@ -38,9 +30,13 @@ These bounties are currently pre-assigned to specific resources, but the same me
 
 * [Issue #53](https://github.com/cryptotechguru/EDENomicon/issues/53): Project Postmortem - [[Bounty-53]]
 
-* [Issue #54](https://github.com/cryptotechguru/EDENomicon/issues/54): Documentation and Promotion - [[Bounty-54]]
-
 ## Bounties in Triage Stage
+
+* [Issue #41](https://github.com/cryptotechguru/EDENomicon/issues/41): Filecoin Use Cases and Designs - [[Bounty-41]]
+
+* [Issue #42](https://github.com/cryptotechguru/EDENomicon/issues/42): Development Environments - [[Bounty-42]]
+
+* [Issue #54](https://github.com/cryptotechguru/EDENomicon/issues/54): Documentation and Promotion - [[Bounty-54]]
 
 ## Bounties in Proposed Stage
 
@@ -49,3 +45,8 @@ These bounties are currently pre-assigned to specific resources, but the same me
 ## Bounties in Review Stage
 
 ## Bounties in Completed Stage
+
+* [Issue #39](https://github.com/cryptotechguru/EDENomicon/issues/39): Prepare Metatron Github Repository - [[Bounty-39]] 
+
+* [Issue #40](https://github.com/cryptotechguru/EDENomicon/issues/40): Nomicon Collaboration Space - [[Bounty-40]]
+
