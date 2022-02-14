@@ -27,8 +27,8 @@ The following **Active Players** are participating in the creation of this deliv
 
 | Active Player | Proportional Share | Preferred Currency | Payment Value |
 |---------------|:------------------:|:------------------:|--------------:|
-| @flaxscrip    | 1/3              | FIL                | 1,285USD      |
-| @macterra     | 1/3              | FIL                |   643USD      |
-| @aiggdev      | 1/3              | FIL                | 1,286USD      |
+| @flaxscrip    | 1/3              | FIL                | 2,000USD      |
+| @macterra     | 1/3              | FIL                | 2,000USD      |
+| @aiggdev      | 1/3              | FIL                | 2,000USD      |
 
 
