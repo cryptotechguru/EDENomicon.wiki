@@ -2,9 +2,9 @@ NOTE: This is a draft document for planning and collaboration purposes.
 
 # GOAL: To release a public reference implementation of the EDEN Protocol, enabling _decentralized product supply chain traceability_. 
 
-EDEN's MVP will provide simple user and system interfaces needed to capture the unique stories of our products.
+EDEN will provide the UI and API needed to capture the stories of our products.
 
-Our users need to differentiate their products by _telling the product's story_ from their unique perspective. For example, farmers producing better-quality goods (ex: organic farming, particular terroir, etc) want these qualities to be known so that the associated product can be valued accurately by their clients. 
+Our users need to differentiate their products in a commoditized market. EDEN provides an environment where a farmer producing a better-quality good (ex: organic farming, particular terroir, etc) can document these qualities and safely share the information with 3rd parties to reach a more accurate valuation of the associated product. 
 
 The EDEN protocol facilitates association of documented *evidence* to any number of product *claims* that compose a product's *story*. These stories can contain extremely valuable data. EDEN makes use of blockchain technology to protect product data and data authorship rights. 
 
