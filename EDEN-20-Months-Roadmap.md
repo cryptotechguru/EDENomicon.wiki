@@ -25,7 +25,9 @@ We divide our 20 months roadmap in 4x releases as follow:
 3.  Authorship Transfer Release (Alpha-3)
 4.  **Storyteller MVP Release (Beta-1)**
 
-Each release provides value to our targeted user-base. With each release, we will integrate real-world operational data with EDEN.
+Each release provides value to our targeted user-base. With each release, we will integrate real-world operational data with EDEN. The diagram below illustrates a product's story and traceability by connecting together documents from multiple supply-chain participants. 
+![EDEN Sample Product Story](https://library.edenprotocol.io/ipfs/QmNP1E5jFASqa83rFUS4earJH4fKCy76KMG8tavFHKZYgh?filename=EDEN%20Data.png)
+[(click here for an animated video version)](https://library.edenprotocol.io/ipfs/QmdWkNP7M17afY89tFxqBRGcwnX6XVqR4utVrFUxrcBubC?filename=EDEN%20Story%20Diagram.mov)
 
 # EDEN Core Team
 
