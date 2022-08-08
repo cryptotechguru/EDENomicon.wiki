@@ -1,19 +1,23 @@
-# Prepare Development Environments
+# Prepare Demonstration Environment
 
 Issue link: (https://github.com/cryptotechguru/EDENomicon/issues/42)
 
-## Bounty Stage: Triage
+## Bounty Stage: In Progress
 
 ## Roles
 
-* **Lead Gatekeeper:** @flaxscrip
-* **Lead Keymaster:** @aiggdev
-* **Assigned Treasurer:** @realChainLife (to be confirmed)
+* **Lead Gatekeeper:** @macterra
+* **Lead Keymaster:** @flaxscrip
+* **Assigned Treasurer:** @realChainLife
 * **Associated Project:** (https://nomicon.edenprotocol.io/Projects/Metatron_Protocol_Launch/)
 
 ## Requirements
 
-Gatekeeper to provide designs here. Complete delivery of Development Environments as defined in the Issue linked above.
+The requirement is being adjusted from deploying a --Development-- to deploying a *Demonstration* environment. Adjustment to scope has been confirmed with @realChainLife.
+
+The EDEN Pilot team urgently needs a (relatively) stable IPFS + Metatron environment to deploy real-world test data from farm, labs, and product quality reviewers. 
+
+GOAL: Launch a fully-operational (as-is features) IPFS and Metatron node for use at conference presentations and other public demonstrations.
 
 ## Estimates & Funding
 
