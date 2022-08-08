@@ -59,9 +59,9 @@ The roadmap lists specific major deliverables for each work-sprint as requested 
 
 ## Data Protection (Release Alpha-I)
 
-This 5-months long Epic will provide an operational implementation of all protocols required for users to _claim ownership_ of their data. This release implements _proof-of-existence_ using the underling *Metatron* functionality. 
+This 5-month long Epic will provide an operational implementation of all protocols required for users to _claim ownership_ of their data. This release implements _proof-of-existence_ using the underlying [Metatron](https://cryptotechguru.github.io/metatron/) functionality. 
 
-Data protection is an important first-step towards the realization of EDEN. Supply chain data producers are typically reluctant to "share" product data because of the fear of losing control of the information. The EDEN Data Protection release enables a user to digitally claim _authorship right_ over a specific document and its future revisions.
+Data protection is an important first step towards the realization of EDEN. Supply chain data producers are typically reluctant to "share" product data because of the fear of losing control of the information. The EDEN Data Protection release enables a user to digitally claim _authorship right_ over a specific document and its future revisions.
 
 | Sprint | Business Team Deliverable                  | Technical Team Deliverable             |
 |--------|--------------------------------------------|----------------------------------------|
