@@ -57,7 +57,7 @@ Ongoing throughout the roadmap below are early adopter promotion, real-world dat
 
 The roadmap lists specific major deliverables for each work-sprint as requested by the Filecoin Foundation for financing planning and funds release purposes.
 
-## Data Protect (Release Alpha-I)
+## Data Protection (Release Alpha-I)
 
 This 5-months long Epic will provide an operational implementation of all protocols required for users to _claim ownership_ of their data. This release implements _proof-of-existence_ using the underling *Metatron* functionality. 
 
