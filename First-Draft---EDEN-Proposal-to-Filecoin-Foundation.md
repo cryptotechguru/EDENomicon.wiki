@@ -8,23 +8,23 @@ EDEN is a much needed data network where the quality and provenance of any agric
 The cannabis and hemp industries are heavily regulated and have complex supply chains with final products including medicinal compounds, food, industrial products, hempcrete, biofuels, and thousands of other products. EDEN benefits from this complexity and as a result, we will have a very robust protocol for web3 supply chain management. We are connecting, perhaps for the first time, an immense web of data about our products. Today, this data remains hidden in private databases. Tomorrow, everyone will want to publish how they added value to a product. 
 
 VALUE
-BENEFITS OF DOING IT
-We are building a decentralized public data commons that will level the playing field and create a path to equitable data sales and sharing as opposed to current predatory “Big Data” models. The EDEN is a place where businesses can compete and farmers can leverage their assets. This disruptive technology, once at maturity, will enable a future where supply chain data producers are recognized, respected, and rewarded for sharing information and collaborating with one another.
+BENEFITS OF DOING THE PROJECT
+1. We are building a decentralized public data commons that will level the playing field and create a path to equitable data sales and sharing as opposed to current predatory “Big Data” models. The EDEN is a place where businesses can compete and farmers can leverage their assets. This disruptive technology, once at maturity, will enable a future where supply chain data producers are recognized, respected, and rewarded for sharing information and collaborating with one another.
 
-Cannabis ventures can be risky and investors are worried about not maximizing their ROI. By smoothing out the supply chain through blockchain and Web 3 tech, will allow investors to be profitable and for more investors to invest their money into cannabis endeavors. We have the opportunity to develop a supply chain that does not already exist. Instead of changing an old and broken system, we get to design and build a robust supply chain based on blockchain and Web 3 technologies that can be applied to all biological supply chains, including food, both locally and globally. 
+2. Cannabis ventures can be risky and investors are worried about not maximizing their ROI. By smoothing out the supply chain through blockchain and Web 3 tech, will allow investors to be profitable and for more investors to invest their money into cannabis endeavors. We have the opportunity to develop a supply chain that does not already exist. Instead of changing an old and broken system, we get to design and build a robust supply chain based on blockchain and Web 3 technologies that can be applied to all biological supply chains, including food, both locally and globally. 
 
-	The EDEN will make transactions less costly and increase profitability by streamlining the process, removing 3rd parties, and keeping farmers profitable while keeping prices down for consumers. This will even the playing field and allow more people to participate in a healthy and profitable industry. In the long term, research using data on the EDEN can be used to help develop industry-wide standards. The EDEN is not only going to benefit the cannabis industry, but hemp, mushrooms, and other biological entheogens as well. Once this pilot is successfully completed, our findings can be applied to multiple alternative agriculture industries as well as mainstream agriculture.
+3. The EDEN will make transactions less costly and increase profitability by streamlining the process, removing 3rd parties, and keeping farmers profitable while keeping prices down for consumers. This will even the playing field and allow more people to participate in a healthy and profitable industry. In the long term, research using data on the EDEN can be used to help develop industry-wide standards. The EDEN is not only going to benefit the cannabis industry, but hemp, mushrooms, and other biological entheogens as well. Once this pilot is successfully completed, our findings can be applied to multiple alternative agriculture industries as well as mainstream agriculture.
 
 Here are some real-world problems where EDEN can provide value: 
-Preventing Lab shopping (Verifying CoA results to prevent fraudulent/inaccurate results from being passed off as accurate)
-Environmental best practices (Quantifying sustainability efforts)
-Help protect small growers' genetics using the blockchain to establish prior art.
-Project management/coordination among small growers and other small businesses
-Research in new plant medicines, industrial products, and genomics understanding 
-Peer-to-peer equity among the network participants and collaborators
-Elevate seed to sale tracking where current Cannabis Tracking Systems lack.
+2. Preventing Lab shopping (Verifying CoA results to prevent fraudulent/inaccurate results from being passed off as accurate)
+3. Environmental best practices (Quantifying sustainability efforts)
+4. Help protect small growers' genetics using the blockchain to establish prior art.
+5. Project management/coordination among small growers and other small businesses
+6. Research in new plant medicines, industrial products, and genomics understanding 
+7. Peer-to-peer equity among the network participants and collaborators
+8. Elevate seed to sale tracking where current Cannabis Tracking Systems lack.
 
-RISKS IF WE DON’T
+RISKS OF NOT DOING THE PROJECT
 1. Current supply chain in this industry is fragmented and messy due to the fact that it is a new supply chain in this world. While supply chains are functioning for many other agricultural and manufacturing industries, ours is unique and has yet to be developed at all. If we do not create something that works, then we will continue to flail and lose time, money, and resources.
 
 2. In the United States, the legal cannabis market is still very new and undeveloped. There have been many roadblocks to success in the last six years of legal cannabis in California. Many farmers have closed up shop due to the inability to function in this undeveloped system, and many more are at risk of folding as well. Burdensome regulations and dysfunctional supply chains have really put a stop to the progress of building a healthy cannabis industry. If we do not provide a platform for cannabusinesses to conduct business in a way that allows for profitability, we are at risk of losing the small and medium sized businesses both plant touching and auxiliary businesses that all rely on a functioning supply chain. This will put the entire industry in the hands of corporations who will limit access to the plant, reduce diversity in our medicinal offerings, and decrease quality of the medecine and lose jobs.
@@ -47,15 +47,15 @@ DELIVERABLES
 * Marketplace for exchange of data (our data access tokens need to be portable across marketplaces)
 * QC to ensure the system continues to work and develop with current and future technological developments. 
 
-DEVELOPMENT ROADMAP
+[DEVELOPMENT ROADMAP](https://github.com/cryptotechguru/EDENomicon/wiki/EDEN-20-Months-Roadmap)
 In its first iteration, the protocol ([EDEN v.1.0](https://nomicon.edenprotocol.io/Projects/EDEN-Protocol-Definition/)) we are using 4 types of data transactions to implement the web-of-trust: 1) data notary, 2) data catalog, 3) data exchange, and 4) node reputation. With these components we can document farm to consumer quality claims about a specific batch of product; these claims can be evidenced by other participants within the chain (for example, a laboratory report).
 
 The 4 main requirements of the EDEN Protocol are:
-Data Notary: Document proof-of-existence 
-Data Catalog: Document storage 
-Data Reputation: Document history traceability
-Data Exchange: Document versioning rights transfer
-Marketing/Outreach 
+1. Data Notary: Document proof-of-existence 
+1. Data Catalog: Document storage 
+1. Data Reputation: Document history traceability
+1. Data Exchange: Document versioning rights transfer
+1. Marketing/Outreach 
 
 <!-- Please break up your development work into a clear set of milestones. This section needs to be very detailed (will vary on the project, but aim for around 2 pages for this section). → 
 
@@ -88,30 +88,30 @@ Talking Point: Prices per pound of cannabis are tanking, being able to verify qu
 
 SOFTWARE
 1. Notarization - A software to easily upload, folder, and exchange the individual notarized documents that will make up an exchangeable data package.
-1. Data Cataloging - A straightforward, accessible software to collect breeding, cultivation, and end product data the “story”). Additionally, a smooth interface with this outside data collection system to organize packages of data.
-1. Data Exchange - A tokenizing platform to prepare data packages into exchangeable NFT’s
-1. Node Reputation - A platform to communicate transactional metadata and receive consumer feedback information to bolster the reputation of the data package.	
-1. Marketing - EDEN website, whitepapers, webinars, and any other digital marketing deliverables. 
+2. Data Cataloging - A straightforward, accessible software to collect breeding, cultivation, and end product data the “story”). Additionally, a smooth interface with this outside data collection system to organize packages of data.
+3. Data Exchange - A tokenizing platform to prepare data packages into exchangeable NFT’s
+4. Node Reputation - A platform to communicate transactional metadata and receive consumer feedback information to bolster the reputation of the data package.	
+5. Marketing - EDEN website, whitepapers, webinars, and any other digital marketing deliverables. 
 
 <!-- - How many people will be working on each milestone and their roles →
-Notarization - Tech peeps to smooth out the IPFS process
-Christian
-Geeks (How many and who are they?)
+1.Notarization - Tech peeps to smooth out the IPFS process
+  A. Christian
+  B. Geeks (How many and who are they?)
 Data Cataloging (2x) - 
-Joanna/DBS
-Develop software for data collections systems. 
-Orient the stakeholders to the EDEN protocol and onboard them to the IPFS system. 
-May need one other team member - who are they and what is their role?
+  A. Joanna/DBS
+  B. Develop software for data collections systems. 
+  C. Orient the stakeholders to the EDEN protocol and onboard them to the IPFS system. 
+  D. May need one other team member - who are they and what is their role?
 Data Exchange - 
-Caleb - Allele Group
-Elijah - [Genomics DAO](https://cannabisgeno.me/)
+  A. Caleb - Allele Group
+  B. Elijah - [Genomics DAO](https://cannabisgeno.me/)
 Node Reputation 
-Jason - Qual Score
-Marketing
-Mitchell
-Angela
+  A. Jason - Qual Score
+  B. Marketing
+  C. Mitchell
+  D. Angela
 Project Management - for all milestones
-Sarah - Project Manager
+  A. Sarah - Project Manager
 
 
 <!-- - The amount of funding required for each milestone →
