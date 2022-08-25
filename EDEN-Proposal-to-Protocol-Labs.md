@@ -80,43 +80,40 @@ The cannabis and hemp industries are heavily regulated and have complex supply c
 
 In its first iteration, the protocol ([EDEN v.1.0](https://nomicon.edenprotocol.io/Projects/EDEN-Protocol-Definition/)) we are using 4 types of data transactions to implement the web-of-trust: 1) data notary, 2) data catalog, 3) data exchange, and 4) node reputation. With these components we can document farm to consumer quality claims about a specific batch of product; these claims can be evidenced by other participants within the chain (for example, a laboratory report).
 
+Ongoing throughout the roadmap below are early adopter promotion, real-world data integration services, presentation at conferences, and general EDEN protocol marketing and business development activities. Deliverables and work products from these activities will be documented as part of upcoming detailed project plans.
+
+The roadmap lists specific major deliverables for each work-sprint as requested by the Filecoin Foundation for financing planning and funds release purposes.
+
 ### The 5 Milestones of the EDEN Protocol are:
-#### Data Notary: Document proof-of-existence 
-Notarization (cid + Blockchain (Filecoin)) - Get an IPFS server functioning - Prototype Reggie from Cannacountry Farm. Currently using Web3.storage in conjunction with privately hosted IPFS cluster to exchange data, but it is not comprehensive enough for our purposes. We will need to vet and select the most appropriate IPFS server to achieve desired functionality. This includes folders to compile public v private data that multiple people can interface with. Beta test Protocol proof of concept by sending and receiving data to ensure the system is functional. 
-* Software Functionality: A software to easily upload, folder, and exchange the individual notarized documents that will make up an exchangeable data package.
-* Number of people & roles: Tech peeps to smooth out the IPFS process: Christian and the Geeks (How many and who are they?)
-* Funding Required: 
-* Timeline:
+#### Data Protection: (Release Alpha-I) 
+This 5-month long Epic will provide an operational implementation of all protocols required for users to _claim ownership_ of their data. This release implements _proof-of-existence_ using the underlying [Metatron](https://cryptotechguru.github.io/metatron/) functionality. 
 
-#### Data Catalog: Document storage 
-Structure of cid’s, folders & files? Sharing - Data commercialization strategy. Breeding, cultivation, and end product data collection will be....Develop protocol for onboarding companies (Leafworks, SC Labs, Imperial Analytics, etc)  to upload docs directly to IPFS into a collective folder system.
-Beta test onboarding protocol with aligned companies.  
-Have the cultivator/breeder create a folder to hold data keys for their prized cultivar. Some of the data keys will originate with the outside companies/entities who are uploading onto the IPFS and some data keys will be from the cultivator/breeder’s IPFS uploads, into one (or more) container(s). Each file has its own key and each folder has its own key. Currently Web3.storage is being utilized for beta testing but ultimately is not sufficient.
-Information from the cultivator/breeder - Cultivation data collection, Farmer Story - photos, stories, lineage origin story, videos. (How far back to its origin point can we trace this story?)
+Data protection is an important first step towards the realization of EDEN. Supply chain data producers are typically reluctant to "share" product data because of the fear of losing control of the information. The EDEN Data Protection release enables a user to digitally claim _authorship right_ over a specific document and its future revisions.
 
-* Software Functionality: Data collection software and systems for documenting analysis and metrics.
-* Number of people & roles: 
-* Funding Required: 
-* Timeline:
 
-#### Data Reputation: Document history traceability
-* Software Functionality:
-* Number of people & roles:
-* Funding Required: 
-* Timeline:
+#### Data Package (Release Alpha-II) 
+Following the Alpha-I release, we now aim to make the protected data available to others. This 5-months long Epic will provide an operational implementation of all protocols required for users to _package data_ in non-fungible tokens (NFT) recognizable on other networks and/or to _catalog data_ in a *ChainLink* Oracle for consumption by 3rd party systems.
 
-#### Data Exchange: Document versioning rights transfer
-* Software Functionality:
-* Number of people & roles:
-* Funding Required: 
-* Timeline:
+Note that the Data Package functionality could become much more complex in future releases. Our initial NFTs will provide basic "data envelope" functionality (ie: public meta-data with private content only visible to key-holder).
 
-#### Marketing/Outreach 
-* Software Functionality:
-* Number of people & roles:
-* Funding Required: 
-* Timeline:
+#### Authorship Transfer (Release Alpha-III)
 
+This 5-months long Epic will provide an operational implementation of all protocols required for users to _transfer data authorship rights_ to another user. Note that data authorship rights is separate from rights to view the content of a secured data package (NFT) or rights to access the data oracle. 
+
+_Authorship rights_ transfers control of future amendments or retraction of the data from the network. 
+
+In the current Metatron implementation, transfer of authorship rights is done on the _Tesseract_ blockchain. This Epic will require integration with the *Filecoin* blockchain. This will continue to deepen our integration with the vast IPFS + ChainLink + Filecoin ecosystem.
+
+#### Storyteller MVP (Release Beta-1)
+
+This 5-months long Epic will provide our first _minimal viable product_ (MVP) with the launch of our _storyteller interface_. 
+
+The storyteller functionality will require the creation of three new semantically purposeful Metatron data types: 
+1. Claim: Allows a user to _data protect_ any claim about a specific product or batch of product. (ex: "Batch 1234 was grown using organic farming practices.")
+2. Evidence: Allows a user to associate a _data package_ as being _evidence_ to a _claim_. (ex: "Soil report, chemical analysis report, etc.)
+3. Story: Allows a user to create a collection of _claims_ and _stories_. ("We have the **best terroir**, we use **less water**, and all our products are 100% **organic farmed**").
+
+Valuation of supply chain data will greatly increase as we _associate_ data semantically with other claims, evidence, and stories. These data types will facilitate "linking together" our evidenced product stories for consumers, regulators, business partners, etc.
 
 ## Total Budget Requested
 
