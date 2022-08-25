@@ -1,6 +1,6 @@
-# Open Grant Proposal: `Ethical Data Exchange Network Development`
+# Open Grant Proposal
 
-**Name of Project:**
+**Name of Project:** `Ethical Data Exchange Network Development`
 
 **Proposal Category:** Choose one of `core-dev`, `app-dev`, `devtools-libraries`, `integration-adoption` , `technical-design`, `docs` , `community` , `metaverse` , `research` , `green`  Learn what these categories are here: https://github.com/filecoin-project/devgrants/tree/master/open-grants#readme
 
@@ -38,7 +38,7 @@ The cannabis and hemp industries are heavily regulated and have complex supply c
 2. Cannabis ventures can be risky and investors are worried about not maximizing their ROI. By smoothing out the supply chain through blockchain and Web 3 tech, will allow investors to be profitable and for more investors to invest their money into cannabis endeavors. We have the opportunity to develop a supply chain that does not already exist. Instead of changing an old and broken system, we get to design and build a robust supply chain based on blockchain and Web 3 technologies that can be applied to all biological supply chains, including food, both locally and globally. 
 3. The EDEN will make transactions less costly and increase profitability by streamlining the process, removing 3rd parties, and keeping farmers profitable while keeping prices down for consumers. This will even the playing field and allow more people to participate in a healthy and profitable industry. In the long term, research using data on the EDEN can be used to help develop industry-wide standards. The EDEN is not only going to benefit the cannabis industry, but hemp, mushrooms, and other biological entheogens as well. Once this pilot is successfully completed, our findings can be applied to multiple alternative agriculture industries as well as mainstream agriculture.
 
-Here are some real-world problems where EDEN can provide value: 
+#### Real-world problems where EDEN can provide value: 
 1. Preventing Lab shopping (Verifying CoA results to prevent fraudulent/inaccurate results from being passed off as accurate)
 2. Environmental best practices (Quantifying sustainability efforts)
 3. Help protect small growers' genetics using the blockchain to establish prior art.
@@ -50,7 +50,7 @@ Here are some real-world problems where EDEN can provide value:
 ### RISKS OF NOT GETTING IT RIGHT
 1. Current supply chain in this industry is fragmented and messy due to the fact that it is a new supply chain in this world. While supply chains are functioning for many other agricultural and manufacturing industries, ours is unique and has yet to be developed at all. If we do not create something that works, then we will continue to flail and lose time, money, and resources.
 2. In the United States, the legal cannabis market is still very new and undeveloped. There have been many roadblocks to success in the last six years of legal cannabis in California. Many farmers have closed up shop due to the inability to function in this undeveloped system, and many more are at risk of folding as well. Burdensome regulations and dysfunctional supply chains have really put a stop to the progress of building a healthy cannabis industry. If we do not provide a platform for cannabusinesses to conduct business in a way that allows for profitability, we are at risk of losing the small and medium sized businesses both plant touching and auxiliary businesses that all rely on a functioning supply chain. This will put the entire industry in the hands of corporations who will limit access to the plant, reduce diversity in our medicinal offerings, and decrease quality of the medecine and lose jobs.
-3. A clear case study on the risks present without the EDA and the EDEN is the cautionary tale of Phylos Bioscience. EDA was formed in the wake of the Phylos Bioscience scandal that resulted in the closure of the [Open Cannabis Project OCP).](https://medium.com/opencannabisproject/re-phylos-the-future-of-ocp-2707ebb4de43) Phylos earned the trust of the underground cannabis community in order to sequence cannabis genetics, resulting in the most complete data map of the genome in existence. A viral video showing one of the co-founders pitching the company to investors in a way contrary to their stated ideals, and those of the highly distrustful community., sent ripples through the industry, and resulted in further distrust of legal businesses from the emerging market. EDA was formed to continue the research at the core of OCP, in an ethical, fair, and transparent way.
+3. A clear case study on the risks present without the EDA and the EDEN is the cautionary tale of Phylos Bioscience. EDA was formed in the wake of the Phylos Bioscience scandal that resulted in the closure of the [Open Cannabis Project OCP.](https://medium.com/opencannabisproject/re-phylos-the-future-of-ocp-2707ebb4de43) Phylos earned the trust of the underground cannabis community in order to sequence cannabis genetics, resulting in the most complete data map of the genome in existence. A viral video showing one of the co-founders pitching the company to investors in a way contrary to their stated ideals, and those of the highly distrustful community., sent ripples through the industry, and resulted in further distrust of legal businesses from the emerging market. EDA was formed to continue the research at the core of OCP, in an ethical, fair, and transparent way.
 
 ### RISKS THAT WILL MAKE PROJECT EXECUTION DIFFICULT 
 1. Tech - we are still building tech that will be used to create a robust supply chain. Some of it exists and some is still being built. IPFS and filecoin servers are great, but still cumbersome and difficult to setup in agricultural environments.
@@ -82,14 +82,20 @@ In its first iteration, the protocol ([EDEN v.1.0](https://nomicon.edenprotocol.
 
 ### The 5 Milestones of the EDEN Protocol are:
 #### Data Notary: Document proof-of-existence 
-* Software Functionality:
-* Number of people & roles:
+Notarization (cid + Blockchain (Filecoin)) - Get an IPFS server functioning - Prototype Reggie from Cannacountry Farm. Currently using Web3.storage in conjunction with privately hosted IPFS cluster to exchange data, but it is not comprehensive enough for our purposes. We will need to vet and select the most appropriate IPFS server to achieve desired functionality. This includes folders to compile public v private data that multiple people can interface with. Beta test Protocol proof of concept by sending and receiving data to ensure the system is functional. 
+* Software Functionality: A software to easily upload, folder, and exchange the individual notarized documents that will make up an exchangeable data package.
+* Number of people & roles: Tech peeps to smooth out the IPFS process: Christian and the Geeks (How many and who are they?)
 * Funding Required: 
 * Timeline:
 
 #### Data Catalog: Document storage 
-* Software Functionality:
-* Number of people & roles:
+Structure of cid’s, folders & files? Sharing - Data commercialization strategy. Breeding, cultivation, and end product data collection will be....Develop protocol for onboarding companies (Leafworks, SC Labs, Imperial Analytics, etc)  to upload docs directly to IPFS into a collective folder system.
+Beta test onboarding protocol with aligned companies.  
+Have the cultivator/breeder create a folder to hold data keys for their prized cultivar. Some of the data keys will originate with the outside companies/entities who are uploading onto the IPFS and some data keys will be from the cultivator/breeder’s IPFS uploads, into one (or more) container(s). Each file has its own key and each folder has its own key. Currently Web3.storage is being utilized for beta testing but ultimately is not sufficient.
+Information from the cultivator/breeder - Cultivation data collection, Farmer Story - photos, stories, lineage origin story, videos. (How far back to its origin point can we trace this story?)
+
+* Software Functionality: Data collection software and systems for documenting analysis and metrics.
+* Number of people & roles: 
 * Funding Required: 
 * Timeline:
 
