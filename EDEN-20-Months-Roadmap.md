@@ -40,7 +40,7 @@ Below is a team composed of both industry and technology talent; we believe a te
 5.  Quality Assurance (James?, Joshua?)
 6.  Industry Analyst (Mitchell)
 7.  Early Adopter Support (Joanna)
-8.  Business Development (Angela)
+8.  Marketing & Business Development (TBD)
 9.  Integration Services and Tech Support (Christian)
 
 # EDEN Advisor Team
@@ -60,10 +60,10 @@ Ongoing throughout the roadmap below are early adopter promotion, real-world dat
 The roadmap lists specific major deliverables for each work-sprint as requested by the Filecoin Foundation for financing planning and funds release purposes.
 
 ## Data Protection (Release Alpha-I)
-
 This 5-month long Epic will provide an operational implementation of all protocols required for users to _claim ownership_ of their data. This release implements _proof-of-existence_ using the underlying [Metatron](https://cryptotechguru.github.io/metatron/) functionality. 
 
 Data protection is an important first step towards the realization of EDEN. Supply chain data producers are typically reluctant to "share" product data because of the fear of losing control of the information. The EDEN Data Protection release enables a user to digitally claim _authorship right_ over a specific document and its future revisions.
+
 
 | Sprint | Business Team Deliverable                  | Technical Team Deliverable             |
 |--------|--------------------------------------------|----------------------------------------|
@@ -74,7 +74,6 @@ Data protection is an important first step towards the realization of EDEN. Supp
 | 5      | Quality Assurance and Release Report       | Launch Data Protection Functionality   |
 
 ## Data Package (Release Alpha-II)
-
 Following the Alpha-I release, we now aim to make the protected data available to others. This 5-months long Epic will provide an operational implementation of all protocols required for users to _package data_ in non-fungible tokens (NFT) recognizable on other networks and/or to _catalog data_ in a *ChainLink* Oracle for consumption by 3rd party systems.
 
 Note that the Data Package functionality could become much more complex in future releases. Our initial NFTs will provide basic "data envelope" functionality (ie: public meta-data with private content only visible to key-holder).
