@@ -125,12 +125,33 @@ Valuation of supply chain data will greatly increase as we _associate_ data sema
 
 # Team
 
-## Team Members
+## EDEN Core Team
 
 <!-- - Team Member 1 -->
 <!-- - Team Member 2 -->
 <!-- - Team Member 3 -->
-<!-- - ...
+
+Below is a team composed of both industry and technology talent; we believe a team of no more than 10 individuals is ideal for the success of our project.
+
+1. Project Manager (Sarah)
+2. Architecture and Ecosystem (Christian)
+3. Software Engineering and Design (David)
+4. Software Development (James?, Joshua?)
+5. Quality Assurance (James?, Joshua?)
+6. Industry Analyst (Mitchell)
+7. Early Adopter Support (Joanna)
+8. Marketing & Business Development (TBD)
+9. Integration Services and Tech Support (Christian)
+
+## EDEN Advisor Team
+
+Our advisors are selected to provide thought-leadership in their areas of expertise. A reasonable compensation per professional opinion published is sought for up to 10x publications. Each opinion should be of blog-length.
+
+1. Agricultural Technology (Reggie)
+2. Ethical Data and IP (Dale & Jeffrey)
+3. Blockchain and Web3 (Elijah)
+4. Supply Chain Management (Evianne)
+5. Medicinal Research (Dr. Janice Knox)
 
 ## Team Member LinkedIn Profiles
 
