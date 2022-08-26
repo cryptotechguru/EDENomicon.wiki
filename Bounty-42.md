@@ -19,6 +19,14 @@ The EDEN Pilot team urgently needs a (relatively) stable IPFS + Metatron environ
 
 GOAL: Launch a fully-operational (as-is features) IPFS and Metatron node for use at conference presentations and other public demonstrations.
 
+## Deliverables
+
+This bounty provides 2 main deliverables: 
+1. A hosted IPFS Cluster: https://library.edenprotocol.io
+2. A hosted Metatron Node: https://metatron.edenprotocol.io
+
+These servers will host real-world product documentation from EDA members (all data is already public). These documents will become part of the pilot efforts illustrating EDEN and promoting open web3 supply chain management solutions. 
+
 ## Estimates & Funding
 
 Deliverable is valued at 1/12th of overall 72,000USD budget: 6,000USD or equivalent market exchange value in FIL at the time of bounty payment.
