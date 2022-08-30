@@ -68,6 +68,22 @@ The cannabis and hemp industries are heavily regulated and have complex supply c
 * Marketplace for exchange of data (our data access tokens need to be portable across marketplaces)
 * QC to ensure the system continues to work and develop with current and future technological developments. 
 
+
+## EDEN Release Schedule
+
+We divide our 20 months roadmap in 4x releases as follow:
+
+1. Data Protection Release (Alpha-1)
+2. Data Packaging Release (Alpha-2)
+3. Authorship Transfer Release (Alpha-3)
+4. **Storyteller MVP Release (Beta-1)**
+
+Each release provides value to our targeted user-base. With each release, we will integrate real-world operational data with EDEN. The diagram below illustrates a product's story and traceability by connecting together documents from multiple supply-chain participants. 
+![EDEN Sample Product Story](https://library.edenprotocol.io/ipfs/QmNP1E5jFASqa83rFUS4earJH4fKCy76KMG8tavFHKZYgh?filename=EDEN%20Data.png)
+[(click here for an animated video version)](https://library.edenprotocol.io/ipfs/QmdWkNP7M17afY89tFxqBRGcwnX6XVqR4utVrFUxrcBubC?filename=EDEN%20Story%20Diagram.mov)
+
+[(click here for an interactive chart)](https://lucid.app/lucidchart/96a2666b-9129-4822-a0a3-430611055c7e/view?page=0_0&invitationId=inv_7a8c0dcd-7ef0-40b1-ab45-08865d4ef069#)
+
 ## [Development Roadmap](https://github.com/cryptotechguru/EDENomicon/wiki/EDEN-20-Months-Roadmap)
 <!-- Please break up your development work into a clear set of milestones. This section needs to be very detailed (will vary on the project, but aim for around 2 pages for this section). -->
 
@@ -77,6 +93,14 @@ The cannabis and hemp industries are heavily regulated and have complex supply c
 <!-- - How many people will be working on each milestone and their roles -->
 <!-- - The amount of funding required for each milestone -->
 <!-- - How much time this milestone will take to achieve (using real dates) -->
+
+### Planning the Ethical Data Exchange Network
+
+This is a first draft of a roadmap that will contain a list of deliverables spread over a period of 20 months. Each month-long sprint will have a specific set of deliverables and will engage a team of up to 9 individuals forming the project's core team.
+
+Each core team members will be expected to have 20+ hours of availability / week, with the majority of members operating at 35 hours / week.
+
+This plan will also define a list of Expert Advisors. We will define a budget whereby advisors can be compensated for publishing professional opinions after each product release.
 
 In its first iteration, the protocol ([EDEN v.1.0](https://nomicon.edenprotocol.io/Projects/EDEN-Protocol-Definition/)) we are using 4 types of data transactions to implement the web-of-trust: 1) data notary, 2) data catalog, 3) data exchange, and 4) node reputation. With these components we can document farm to consumer quality claims about a specific batch of product; these claims can be evidenced by other participants within the chain (for example, a laboratory report).
 
@@ -147,13 +171,22 @@ Below is a team composed of both industry and technology talent; we believe a te
 
 Our advisors are selected to provide thought-leadership in their areas of expertise. A reasonable compensation per professional opinion published is sought for up to 10x publications. Each opinion should be of blog-length.
 
-1. Agricultural Technology (Reggie)
+1. Cannabis Cultivation & Breeding (Reggie)
 2. Ethical Data and IP (Dale & Jeffrey)
 3. Blockchain and Web3 (Elijah)
 4. Supply Chain Management (Evianne)
 5. Medicinal Research (Dr. Janice Knox)
 
 ## Team Member LinkedIn Profiles
+
+* [Christian Saucier](https://www.linkedin.com/in/csaucier/)
+* [Mitchell Colbert](https://www.linkedin.com/in/mitchellrcolbert/)
+* [Sarah Schuette](https://www.linkedin.com/in/sarah-schuette/)
+* [Joanna Berg](https://www.linkedin.com/in/joanna-berg-6a82b974/)
+* David
+* Reggie
+* Dale Hunt
+
 
 <!-- - Team Member 1 LinkedIn profile -->
 <!-- - Team Member 2 LinkedIn profile -->
@@ -162,6 +195,7 @@ Our advisors are selected to provide thought-leadership in their areas of expert
 
 ## Team Website
 
+[Ethical Data Alliance](https://ethicaldata.net) 
 <!-- Please link to your team's website here (make sure it's `https`) -->
 
 ## Relevant Experience
