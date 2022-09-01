@@ -17,9 +17,9 @@
 
 <!-- This section should be 2-3 paragraphs long. -->
 
-EDEN is a blockchain-secured exchange protocol that enables tokenized data interchange between supply chain systems and participants creating a platform for decentralized supply chain management (D-SCM). Our initial functionality is targeted at securing, cataloging, and exchanging data about a product as it evolves through its supply chain. We are working with the Ethical Data Alliance (EDA), a 501c3 educational non-profit composed of dozens of active commercial operations and ancillary businesses working with natural products who are helping us define meaningful requirements and roadmaps. Natural Product supply chains all have a common features relevant to EDEN such as: 1) relying on a typically decentralized production class [farmers], 2) a final processed product ranging from raw biomaterial to a purified and/or reformulated extract, and 3) all material can be traced back to the original source. 
+EDEN is a blockchain-secured exchange protocol that enables tokenized data interchange between supply chain systems and participants creating a platform for decentralized supply chain management (D-SCM). Our initial functionality is targeted at securing, cataloging, and exchanging data about a product as it evolves through its supply chain. We are working with the Ethical Data Alliance (EDA), a 501c3 educational non-profit composed of dozens of active commercial operations and ancillary businesses working with natural products who are helping us define meaningful requirements and roadmaps. All Natural Product supply chains have three common features relevant to EDEN such as: 1) relying on a typically decentralized production class [farmers], 2) a final processed product ranging from raw biomaterial to a purified and/or reformulated extract, and 3) all material can be traced back to the original source. 
 
-The "[I, Pencil](https://www.youtube.com/watch?v=IYO3tOqDISE)" story by Leonard Read beautifully explains that supply chains are chaotic systems; no one is in control of a supply chain. Over the last few years, global supply chains have been irreparably disrupted. D-SCM is needed for the same reasons as decentralized money and finance. Ethical Data is a new area of global research and development. It stands as much needed guidance against the abuses of Big Data. Ethical Big Data is possible, but it will need to reward and respect each individual data generator.
+The "[I, Pencil](https://www.youtube.com/watch?v=IYO3tOqDISE)" story by Leonard Read beautifully explains that supply chains are chaotic systems; no one is in control of a supply chain. Over the last few years, global supply chains have been irreparably disrupted. D-SCM is needed for the same reasons as decentralized money and finance. Ethical Data is a new area of global research and development which will provide much needed guidance against the abuses of Big Data. Ethical Big Data is possible, but it will need to reward and respect each individual data generator.
 
 EDEN is a much needed data network where the quality and provenance of any agricultural product could be documented. While our initial focus is with natural products, primarily cannabis and hemp, this pilot is a proof of concept to show that the EDEN can track any supply chain. 
 
@@ -35,22 +35,22 @@ The cannabis and hemp industries are heavily regulated and have complex supply c
 
 ### BENEFITS OF DOING THIS RIGHT
 1. We are building a decentralized public data commons that will level the playing field and create a path to equitable data sales and sharing as opposed to current predatory “Big Data” models. The EDEN is a place where businesses can compete and farmers can leverage their assets. This disruptive technology, once at maturity, will enable a future where supply chain data producers are recognized, respected, and rewarded for sharing information and collaborating with one another.
-2. Cannabis ventures can be risky and investors are worried about not maximizing their ROI. By smoothing out the supply chain through blockchain and Web 3 tech, will allow investors to be profitable and for more investors to invest their money into cannabis endeavors. We have the opportunity to develop a supply chain that does not already exist. Instead of changing an old and broken system, we get to design and build a robust supply chain based on blockchain and Web 3 technologies that can be applied to all biological supply chains, including food, both locally and globally. 
+2. Cannabis ventures can be risky and investors are worried about not maximizing their ROI. EDEN will allow investors to be profitable and for more investors to invest their money into cannabis endeavors by smoothing out the supply chain through blockchain and Web 3 tech. We have the opportunity to develop a supply chain that does not already exist. Instead of changing an old and broken system, we get to design and build a robust supply chain based on blockchain and Web 3 technologies that can be applied to all biological supply chains, including food, both locally and globally. 
 3. The EDEN will make transactions less costly and increase profitability by streamlining the process, removing 3rd parties, and keeping farmers profitable while keeping prices down for consumers. This will even the playing field and allow more people to participate in a healthy and profitable industry. In the long term, research using data on the EDEN can be used to help develop industry-wide standards. The EDEN is not only going to benefit the cannabis industry, but hemp, mushrooms, and other biological entheogens as well. Once this pilot is successfully completed, our findings can be applied to multiple alternative agriculture industries as well as mainstream agriculture.
 
 #### Real-world problems where EDEN can provide value: 
-1. Preventing Lab shopping (Verifying CoA results to prevent fraudulent/inaccurate results from being passed off as accurate)
-2. Environmental best practices (Quantifying sustainability efforts)
+1. Verifying lab CoA results to prevent fraudulent/inaccurate results from being passed off as accurate.
+2. Quantifying sustainability efforts through verifying environmental best practices.
 3. Help protect small growers' genetics using the blockchain to establish prior art.
-4. Project management/coordination among small growers and other small businesses
-5. Research in new plant medicines, industrial products, and genomics understanding 
-6. Peer-to-peer equity among the network participants and collaborators
+4. Project management/coordination among small growers and other small businesses.
+5. Research in new plant medicines, industrial products, and genomics understanding. 
+6. Peer-to-peer equity among the network participants and collaborators.
 7. Elevate seed to sale tracking where current Cannabis Tracking Systems lack.
 
 ### RISKS OF NOT GETTING IT RIGHT
-1. Current supply chain in this industry is fragmented and messy due to the fact that it is a new supply chain in this world. While supply chains are functioning for many other agricultural and manufacturing industries, ours is unique and has yet to be developed at all. If we do not create something that works, then we will continue to flail and lose time, money, and resources.
-2. In the United States, the legal cannabis market is still very new and undeveloped. There have been many roadblocks to success in the last six years of legal cannabis in California. Many farmers have closed up shop due to the inability to function in this undeveloped system, and many more are at risk of folding as well. Burdensome regulations and dysfunctional supply chains have really put a stop to the progress of building a healthy cannabis industry. If we do not provide a platform for cannabusinesses to conduct business in a way that allows for profitability, we are at risk of losing the small and medium sized businesses both plant touching and auxiliary businesses that all rely on a functioning supply chain. This will put the entire industry in the hands of corporations who will limit access to the plant, reduce diversity in our medicinal offerings, and decrease quality of the medecine and lose jobs.
-3. A clear case study on the risks present without the EDA and the EDEN is the cautionary tale of Phylos Bioscience. EDA was formed in the wake of the Phylos Bioscience scandal that resulted in the closure of the [Open Cannabis Project OCP.](https://medium.com/opencannabisproject/re-phylos-the-future-of-ocp-2707ebb4de43) Phylos earned the trust of the underground cannabis community in order to sequence cannabis genetics, resulting in the most complete data map of the genome in existence. A viral video showing one of the co-founders pitching the company to investors in a way contrary to their stated ideals, and those of the highly distrustful community., sent ripples through the industry, and resulted in further distrust of legal businesses from the emerging market. EDA was formed to continue the research at the core of OCP, in an ethical, fair, and transparent way.
+1. The current supply chain in this industry is fragmented and messy because it is a new supply chain in this world. While supply chains are functioning for many other agricultural and manufacturing industries, ours is unique and has yet to be developed. If we do not create something that works, then we will continue to flail and lose time, money, and resources.
+2. In the United States, the legal cannabis market is still very new and undeveloped. There have been many roadblocks to success in the last six years of legal cannabis in California. Many farmers have closed up shop due to the inability to function in this undeveloped system, and many more are at risk of folding. Burdensome regulations and dysfunctional supply chains have significantly hindered the progress of building a healthy cannabis industry. If we do not provide a platform for canna-businesses to conduct business in a way that allows for profitability, we are at risk of losing the small and medium sized businesses, both plant touching and auxiliary businesses, that all rely on a functioning supply chain. This will put the entire industry in the hands of corporations who will limit access to the plant, reduce diversity in our medicinal offerings, and decrease quality of the medicine, and lose jobs.
+3. The cautionary tale of Phylos Bioscience is a clear case study on the risks posed in the absence of the EDA and EDEN. EDA was formed in the wake of the Phylos Bioscience scandal that resulted in the closure of the [Open Cannabis Project OCP.](https://medium.com/opencannabisproject/re-phylos-the-future-of-ocp-2707ebb4de43) Phylos earned the trust of the underground cannabis community in order to sequence cannabis genetics, resulting in the most complete data map of the genome in existence. A viral video showing one of the co-founders pitching the company to investors in a way contrary to their stated ideals, and those of the highly distrustful community, sent ripples through the industry, and resulted in further distrust of legal businesses from the emerging market. EDA was formed to continue the research at the core of OCP, in an ethical, fair, and transparent way.
 
 ### RISKS THAT WILL MAKE PROJECT EXECUTION DIFFICULT 
 1. Tech - we are still building tech that will be used to create a robust supply chain. Some of it exists and some is still being built. IPFS and filecoin servers are great, but still cumbersome and difficult to setup in agricultural environments.
@@ -71,7 +71,7 @@ The cannabis and hemp industries are heavily regulated and have complex supply c
 
 ## EDEN Release Schedule
 
-We divide our 20 months roadmap in 4x releases as follow:
+We divide our 20-month roadmap in 4x releases as follow:
 
 1. Data Protection Release (Alpha-1)
 2. Data Packaging Release (Alpha-2)
@@ -79,9 +79,13 @@ We divide our 20 months roadmap in 4x releases as follow:
 4. **Storyteller MVP Release (Beta-1)**
 
 Each release provides value to our targeted user-base. With each release, we will integrate real-world operational data with EDEN. The diagram below illustrates a product's story and traceability by connecting together documents from multiple supply-chain participants. 
+
 ![EDEN Sample Product Story](https://library.edenprotocol.io/ipfs/QmNP1E5jFASqa83rFUS4earJH4fKCy76KMG8tavFHKZYgh?filename=EDEN%20Data.png)
 
+![REV_EDEN Protocol Story Brain - Page 1](https://user-images.githubusercontent.com/106538940/188011882-3ce061d9-a86e-4b18-ac9e-d971cc55d9b9.jpeg)
+
 [(click here for an animated video version)](https://library.edenprotocol.io/ipfs/QmdWkNP7M17afY89tFxqBRGcwnX6XVqR4utVrFUxrcBubC?filename=EDEN%20Story%20Diagram.mov)
+
 
 [(click here for an interactive chart)](https://lucid.app/lucidchart/96a2666b-9129-4822-a0a3-430611055c7e/view?page=0_0&invitationId=inv_7a8c0dcd-7ef0-40b1-ab45-08865d4ef069#)
 
@@ -109,17 +113,20 @@ Ongoing throughout the roadmap below are early adopter promotion, real-world dat
 
 The roadmap lists specific major deliverables for each work-sprint as requested by the Filecoin Foundation for financing planning and funds release purposes.
 
-### The 4 Milestones of the EDEN Protocol are:
+### The 4 Milestones of the EDEN Protocol
 #### Data Protection: (Release Alpha-I) 
 This 5-month long Epic will provide an operational implementation of all protocols required for users to _claim ownership_ of their data. This release implements _proof-of-existence_ using the underlying [Metatron](https://cryptotechguru.github.io/metatron/) functionality. 
 
 Data protection is an important first step towards the realization of EDEN. Supply chain data producers are typically reluctant to "share" product data because of the fear of losing control of the information. The EDEN Data Protection release enables a user to digitally claim _authorship right_ over a specific document and its future revisions.
 
+<img width="655" alt="EDEN 20-Month Roadmap -Alpha I" src="https://user-images.githubusercontent.com/106538940/188009560-43fa37e8-ce63-46df-9745-0924e371c0b7.png">
 
 #### Data Package (Release Alpha-II) 
 Following the Alpha-I release, we now aim to make the protected data available to others. This 5-months long Epic will provide an operational implementation of all protocols required for users to _package data_ in non-fungible tokens (NFT) recognizable on other networks and/or to _catalog data_ in a *ChainLink* Oracle for consumption by 3rd party systems.
 
 Note that the Data Package functionality could become much more complex in future releases. Our initial NFTs will provide basic "data envelope" functionality (ie: public meta-data with private content only visible to key-holder).
+
+<img width="655" alt="EDEN 20-Month Roadmap - Alpha II" src="https://user-images.githubusercontent.com/106538940/188009651-df5c57cd-a343-414e-ba10-ce5b00e7e4db.png">
 
 #### Authorship Transfer (Release Alpha-III)
 
@@ -128,6 +135,8 @@ This 5-months long Epic will provide an operational implementation of all protoc
 _Authorship rights_ transfers control of future amendments or retraction of the data from the network. 
 
 In the current Metatron implementation, transfer of authorship rights is done on the _Tesseract_ blockchain. This Epic will require integration with the *Filecoin* blockchain. This will continue to deepen our integration with the vast IPFS + ChainLink + Filecoin ecosystem.
+
+<img width="655" alt="EDEN 20-Month Roadmap - Alpha III" src="https://user-images.githubusercontent.com/106538940/188009698-0ddf4455-2253-4285-8564-83696692234d.png">
 
 #### Storyteller MVP (Release Beta-1)
 
@@ -140,9 +149,20 @@ The storyteller functionality will require the creation of three new semanticall
 
 Valuation of supply chain data will greatly increase as we _associate_ data semantically with other claims, evidence, and stories. These data types will facilitate "linking together" our evidenced product stories for consumers, regulators, business partners, etc.
 
+<img width="653" alt="EDEN 20-Month Roadmap - Beta I" src="https://user-images.githubusercontent.com/106538940/188009737-2168e22c-2006-4be6-aa66-8328705a8e77.png">
+
 ## Total Budget Requested
 
 <!--Sum up the total requested budget across all milestones, and include that figure here. Also, please include a budget breakdown to specify how you are planning to spend these funds. -->
+
+### EDEN Roadmap Cost Model - Summary Page
+
+<img width="886" alt="EDEN 20-Month Roadmap Cost Model" src="https://user-images.githubusercontent.com/106538940/188008730-088b00a1-0105-4850-af5b-7a5146f2c16d.png">
+
+### EDEN 20 Month Resource cost breakdown
+
+<img width="1389" alt="EDEN 20 Month Resource cost breakdown" src="https://user-images.githubusercontent.com/106538940/188008938-a1ab44cf-ae0a-4c01-b44d-b8e2f4f30e84.png">
+
 
 ## Maintenance and Upgrade Plans
 
@@ -161,8 +181,8 @@ Below is a team composed of both industry and technology talent; we believe a te
 1. Project Manager (Sarah)
 2. Architecture and Ecosystem (Christian)
 3. Software Engineering and Design (David)
-4. Software Development (James?, Joshua?)
-5. Quality Assurance (James?, Joshua?)
+4. Software Development (TBD)
+5. Quality Assurance (TBD)
 6. Industry Analyst (Mitchell)
 7. Early Adopter Support (Joanna)
 8. Marketing & Business Development (TBD)
@@ -215,6 +235,19 @@ Our advisors are selected to provide thought-leadership in their areas of expert
 <!-- Please link to your team's website here (make sure it's `https`) -->
 
 ## Relevant Experience
+
+### Christian Saucier
+
+### Mitchell Colbert
+
+### Sarah Schuette, COO/CIO
+Co-Founder of Dirty Business Soil Consulting & Analysis (Est. 2012), which provides soil analytical services and agronomic consulting support for pest and disease management, fertilizer applications, and other best agricultural practices. Over a decade working in cannabis agriculture both pre- and post-regulatory landscapes. Experience with IP development for domestic and international cannabis start-ups. Supporting compliant standardized operations through custom database design and implementation. Merging cannabis, science, and technology to run a modern business.
+
+### Joanna Berg, CEO/CFO
+Co-Founder of Dirty Business Soil Consulting & Analysis (Est. 2012), which provides soil analytical services and agronomic consulting support for pest and disease management, fertilizer applications, and other best agricultural practices. Over a decade working in cannabis agriculture both pre- and post-regulatory landscapes. Experience with IP development for domestic and international cannabis start-ups. Supporting compliant standardized operations through custom database design and implementation. Merging cannabis, science, and technology to run a modern business.
+
+### David
+
 
 <!-- Please describe (in words) your team's relevant experience, and why you think you are the right team to build this project. You can cite your team's prior experience in similar domains, doing similar dev work, individual team members' backgrounds, etc. -->
 
