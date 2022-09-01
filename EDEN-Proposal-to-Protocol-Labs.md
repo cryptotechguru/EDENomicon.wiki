@@ -79,7 +79,9 @@ We divide our 20 months roadmap in 4x releases as follow:
 4. **Storyteller MVP Release (Beta-1)**
 
 Each release provides value to our targeted user-base. With each release, we will integrate real-world operational data with EDEN. The diagram below illustrates a product's story and traceability by connecting together documents from multiple supply-chain participants. 
-![EDEN Sample Product Story](https://library.edenprotocol.io/ipfs/QmNP1E5jFASqa83rFUS4earJH4fKCy76KMG8tavFHKZYgh?filename=EDEN%20Data.png)
+![EDEN Sample Product Story](
+
+(https://library.edenprotocol.io/ipfs/QmNP1E5jFASqa83rFUS4earJH4fKCy76KMG8tavFHKZYgh?filename=EDEN%20Data.png)
 [(click here for an animated video version)](https://library.edenprotocol.io/ipfs/QmdWkNP7M17afY89tFxqBRGcwnX6XVqR4utVrFUxrcBubC?filename=EDEN%20Story%20Diagram.mov)
 
 [(click here for an interactive chart)](https://lucid.app/lucidchart/96a2666b-9129-4822-a0a3-430611055c7e/view?page=0_0&invitationId=inv_7a8c0dcd-7ef0-40b1-ab45-08865d4ef069#)
@@ -178,14 +180,28 @@ Our advisors are selected to provide thought-leadership in their areas of expert
 5. Medicinal Research (Dr. Janice Knox)
 
 ## Team Member LinkedIn Profiles
+### Core Team
+|Core Team Member|Role|Linked in Profile|GitHub|
+|:--------:|:--------:|:--------:|:-------:|
+|Christian Saucier|Tech Services & Support|[Linked In](https://www.linkedin.com/in/csaucier/)|[GitHub](https://github.com/Flaxscrip)||TBD|Architecture and Ecosystem|[Linked In]()|[GitHub]()
+|Mitchell Colbert|Industry Analyst|[Linked In](https://www.linkedin.com/in/mitchellrcolbert/)|[GitHub](https://github.com/NeverG0nnaGiveYouUp)|
+|Sarah Schuette|Project Manager|[Linked In](https://www.linkedin.com/in/sarah-schuette/)|[GitHub](https://github.com/Sarah-lee123)|
+|Joanna Berg|BizDev & Early Adopter Support|[Linked In](https://www.linkedin.com/in/joanna-berg-6a82b974/)|[GitHub](https://github.com/joma13)|
+|David|Software Engineering|[Linked In]()|[GitHub](https://github.com/macterra)|
+|TBD|Architecture and Ecosystem|[Linked In]()|[GitHub]()|
+|TBD|Software Development|[Linked In]()|[GitHub]()|
+|TBD|Business Quality Analyst|[Linked In]()|[GitHub]()|
+|TBD|Marketing|[Linked In]()|[GitHub]()|
 
-* [Christian Saucier](https://www.linkedin.com/in/csaucier/)
-* [Mitchell Colbert](https://www.linkedin.com/in/mitchellrcolbert/)
-* [Sarah Schuette](https://www.linkedin.com/in/sarah-schuette/)
-* [Joanna Berg](https://www.linkedin.com/in/joanna-berg-6a82b974/)
-* David
-* Reggie
-* Dale Hunt
+|Advisor Name|Role|Linked in Profile|
+|:--------:|:--------:|:--------:|
+|Reggie Weedman|Cannabis Cultivation & Breeding|[Linked In]()
+|Caleb Marks|Blockchain and Web3|[Linked In](https://www.linkedin.com/search/results/all/?heroEntityKey=urn%3Ali%3Aorganization%3A82323980&keywords=allele%20group&origin=RICH_QUERY_SUGGESTION&position=0&searchId=7845775c-b812-4ff4-b9bb-dcaa5e43e619&sid=DUT)|
+|Dale Hunt|Ethical Data and IP|[Linked In](https://www.linkedin.com/in/dale-c-hunt-b9502a4/)|
+|Jeffrey Hamilton|Ethical Data and IP|[Linked In](https://www.linkedin.com/in/jeffreymhamilton/)|
+|Elijah Spina|Blockchain and Web3|[Linked In](https://www.linkedin.com/in/elijahspina/)|
+|Eviane Ita|Supply Chain Management|[Linked In](https://www.linkedin.com/in/eviane-ita777777/)|
+|Dr. Janice Knox|Medicinal Research|[Linked In](https://www.linkedin.com/in/janicevaughn/)|
 
 
 <!-- - Team Member 1 LinkedIn profile -->
