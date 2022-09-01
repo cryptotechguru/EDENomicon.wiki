@@ -79,9 +79,8 @@ We divide our 20 months roadmap in 4x releases as follow:
 4. **Storyteller MVP Release (Beta-1)**
 
 Each release provides value to our targeted user-base. With each release, we will integrate real-world operational data with EDEN. The diagram below illustrates a product's story and traceability by connecting together documents from multiple supply-chain participants. 
-![EDEN Sample Product Story](
+![EDEN Sample Product Story](https://library.edenprotocol.io/ipfs/QmNP1E5jFASqa83rFUS4earJH4fKCy76KMG8tavFHKZYgh?filename=EDEN%20Data.png)
 
-(https://library.edenprotocol.io/ipfs/QmNP1E5jFASqa83rFUS4earJH4fKCy76KMG8tavFHKZYgh?filename=EDEN%20Data.png)
 [(click here for an animated video version)](https://library.edenprotocol.io/ipfs/QmdWkNP7M17afY89tFxqBRGcwnX6XVqR4utVrFUxrcBubC?filename=EDEN%20Story%20Diagram.mov)
 
 [(click here for an interactive chart)](https://lucid.app/lucidchart/96a2666b-9129-4822-a0a3-430611055c7e/view?page=0_0&invitationId=inv_7a8c0dcd-7ef0-40b1-ab45-08865d4ef069#)
@@ -110,7 +109,7 @@ Ongoing throughout the roadmap below are early adopter promotion, real-world dat
 
 The roadmap lists specific major deliverables for each work-sprint as requested by the Filecoin Foundation for financing planning and funds release purposes.
 
-### The 5 Milestones of the EDEN Protocol are:
+### The 4 Milestones of the EDEN Protocol are:
 #### Data Protection: (Release Alpha-I) 
 This 5-month long Epic will provide an operational implementation of all protocols required for users to _claim ownership_ of their data. This release implements _proof-of-existence_ using the underlying [Metatron](https://cryptotechguru.github.io/metatron/) functionality. 
 
