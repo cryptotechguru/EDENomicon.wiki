@@ -34,8 +34,6 @@ These bounties are currently pre-assigned to specific resources, but the same me
 
 * [Issue #41](https://github.com/cryptotechguru/EDENomicon/issues/41): Filecoin Use Cases and Designs - [[Bounty-41]]
 
-* [Issue #42](https://github.com/cryptotechguru/EDENomicon/issues/42): Development Environments - [[Bounty-42]]
-
 * [Issue #54](https://github.com/cryptotechguru/EDENomicon/issues/54): Documentation and Promotion - [[Bounty-54]]
 
 ## Bounties in Proposed Stage
@@ -43,6 +41,9 @@ These bounties are currently pre-assigned to specific resources, but the same me
 ## Bounties in Progress Stage
 
 ## Bounties in Review Stage
+
+* [Issue #42](https://github.com/cryptotechguru/EDENomicon/issues/42): Development Environments - [[Bounty-42]]
+
 
 ## Bounties in Completed Stage
 
