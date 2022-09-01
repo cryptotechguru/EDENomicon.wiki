@@ -192,6 +192,7 @@ Our advisors are selected to provide thought-leadership in their areas of expert
 |TBD|Business Quality Analyst|[Linked In]()|[GitHub]()|
 |TBD|Marketing|[Linked In]()|[GitHub]()|
 
+### Advisor Team
 |Advisor Name|Role|Linked in Profile|
 |:--------:|:--------:|:--------:|
 |Reggie Weedman|Cannabis Cultivation & Breeding|[Linked In]()
