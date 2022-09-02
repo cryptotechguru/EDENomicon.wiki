@@ -2,7 +2,7 @@
 
 Issue link: (https://github.com/cryptotechguru/EDENomicon/issues/42)
 
-## Bounty Stage: In Review
+## Bounty Stage: Approved by Treasurer
 
 ## Roles
 
@@ -39,8 +39,7 @@ The following **Active Players** participated in the creation of this deliverabl
 
 | Active Player | Proportional Share | Preferred Currency | Payment Value |
 |---------------|:------------------:|:------------------:|--------------:|
-| @flaxscrip    | 1/3                | FIL                | 2,000USD      |
-| @aiggdev      | 1/3                | FIL                | 2,000USD      |
-| @macterra     | 1/3                | FIL                | 2,000USD      |
+| @flaxscrip    | 1/2                | FIL                | 3,000USD      |
+| @macterra     | 1/2                | FIL                | 2,000USD      |
 
 
