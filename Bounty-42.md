@@ -40,6 +40,6 @@ The following **Active Players** participated in the creation of this deliverabl
 | Active Player | Proportional Share | Preferred Currency | Payment Value |
 |---------------|:------------------:|:------------------:|--------------:|
 | @flaxscrip    | 1/2                | FIL                | 3,000USD      |
-| @macterra     | 1/2                | FIL                | 2,000USD      |
+| @macterra     | 1/2                | FIL                | 3,000USD      |
 
 
