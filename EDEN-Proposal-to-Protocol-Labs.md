@@ -80,7 +80,7 @@ We divide our 20-month roadmap in 4x releases as follow:
 
 Each release provides value to our targeted user-base. With each release, we will integrate real-world operational data with EDEN. The diagram below illustrates a product's story and traceability by connecting together documents from multiple supply-chain participants. 
 
-![EDEN Sample Product Story](https://library.edenprotocol.io/ipfs/QmNP1E5jFASqa83rFUS4earJH4fKCy76KMG8tavFHKZYgh?filename=EDEN%20Data.png)
+
 
 ![REV_EDEN Protocol Story Brain - Page 1](https://user-images.githubusercontent.com/106538940/188011882-3ce061d9-a86e-4b18-ac9e-d971cc55d9b9.jpeg)
 
