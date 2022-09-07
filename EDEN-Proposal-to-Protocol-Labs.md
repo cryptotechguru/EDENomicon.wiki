@@ -35,8 +35,8 @@ The cannabis and hemp industries are heavily regulated and have complex supply c
 
 ### BENEFITS OF DOING THIS RIGHT
 1. We are building a decentralized public data commons that will level the playing field and create a path to equitable data sales and sharing as opposed to current predatory “Big Data” models. The EDEN is a place where businesses can compete and farmers can leverage their assets. This disruptive technology, once at maturity, will enable a future where supply chain data producers are recognized, respected, and rewarded for sharing information and collaborating with one another.
-2. Cannabis ventures can be risky and investors are worried about not maximizing their ROI. EDEN will allow investors to be profitable and for more investors to invest their money into cannabis endeavors by smoothing out the supply chain through blockchain and Web 3 tech. We have the opportunity to develop a supply chain that does not already exist. Instead of changing an old and broken system, we get to design and build a robust supply chain based on blockchain and Web 3 technologies that can be applied to all biological supply chains, including food, both locally and globally. 
-3. The EDEN will make transactions less costly and increase profitability by streamlining the process, removing 3rd parties, and keeping farmers profitable while keeping prices down for consumers. This will even the playing field and allow more people to participate in a healthy and profitable industry. In the long term, research using data on the EDEN can be used to help develop industry-wide standards. The EDEN is not only going to benefit the cannabis industry, but hemp, mushrooms, and other biological entheogens as well. Once this pilot is successfully completed, our findings can be applied to multiple alternative agriculture industries as well as mainstream agriculture.
+2. Cannabis ventures can be risky and investors are worried about not maximizing their ROI. EDEN will allow investors to be profitable and for more investors to invest their money into cannabis endeavors by smoothing out the supply chain through blockchain and Web3 tech. We have the opportunity to develop a supply chain that does not already exist. Instead of changing an old and broken system, we get to design and build a robust supply chain solution based on blockchain and Web3 technologies that can be applied to all biological supply chains, including food, both locally and globally. 
+3. The EDEN will make transactions less costly and increase profitability by streamlining data exchange process, facilitate data valuation, and differentiate better-farmed products for consumers. This will even the playing field and allow more people to participate in a healthy and profitable industry. In the long term, research using data on the EDEN can be used to help develop industry-wide standards. The EDEN is not only going to benefit the cannabis industry, but hemp, mushrooms, and other biological entheogens as well. Once this pilot is successfully completed, our findings can be applied to multiple alternative agriculture industries as well as mainstream agriculture.
 
 #### Real-world problems where EDEN can provide value: 
 1. Verifying lab CoA results to prevent fraudulent/inaccurate results from being passed off as accurate.
@@ -55,19 +55,13 @@ The cannabis and hemp industries are heavily regulated and have complex supply c
 ### RISKS THAT WILL MAKE PROJECT EXECUTION DIFFICULT 
 1. Tech - we are still building tech that will be used to create a robust supply chain. Some of it exists and some is still being built. IPFS and filecoin servers are great, but still cumbersome and difficult to setup in agricultural environments.
 2. Mainstream adoption - many are burnt out and skeptical. We are still building and many people want a solution that already works. This is why we are asking for funding, to get this to a place where we can start providing solutions as quickly as possible. 
-3. Lack of Funding/Support
+3. Lack of Funding/Support - the industry problem and the demand for a solution are clear, but financing a technology project like this requires outside assistance, which we hope could come from the Filecoin Foundation. 
 
 ## Deliverables
 <!-- Please describe in details what your final deliverable for this project will be. Include a specification of the project and what functionality the software will deliver when it is finished. -->
+The EDEN Release Schedule below details a series of monthly deliverables spread over a period of 20 months. These "milestone" deliverables mark the completion of significant work that will generate many more sub-deliverables not listed here. 
 
-* IPFS - File storage on Blockchain
-* Data collection software and systems for analysis and metrics - Collect, organize, analyze, report
-* Data cataloging standards
-* EDEN is being built as an open source software (OSS) protocol with associated smart contracts, APIs, and reference library (The protocol is OSS. The data is private).
-* Tokenization and NFT platform - Data on the EDEN could be packaged for sale as new products. 
-* Marketplace for exchange of data (our data access tokens need to be portable across marketplaces)
-* QC to ensure the system continues to work and develop with current and future technological developments. 
-
+We propose 2 categories of deliverables: 1) Business, and 2) Technology. The business deliverables will include project planning, requirements definition, quality assurance, business development, and customer support.  Technology deliverables will provide OSS code, designs, systems integrations, toolchains, and operating environment to showcase and use the technology.
 
 ## EDEN Release Schedule
 
@@ -101,13 +95,13 @@ Each release provides value to our targeted user-base. With each release, we wil
 
 ### Planning the Ethical Data Exchange Network
 
-This is a first draft of a roadmap that will contain a list of deliverables spread over a period of 20 months. Each month-long sprint will have a specific set of deliverables and will engage a team of up to 9 individuals forming the project's core team.
+This is a roadmap that contains a list of deliverables spread over a period of 20 months. Each month-long sprint will have a specific set of deliverables and will engage a team of up to 9-10 individuals forming the project's core team.
 
 Each core team members will be expected to have 20+ hours of availability / week, with the majority of members operating at 35 hours / week.
 
 This plan will also define a list of Expert Advisors. We will define a budget whereby advisors can be compensated for publishing professional opinions after each product release.
 
-In its first iteration, the protocol ([EDEN v.1.0](https://nomicon.edenprotocol.io/Projects/EDEN-Protocol-Definition/)) we are using 4 types of data transactions to implement the web-of-trust: 1) data notary, 2) data catalog, 3) data exchange, and 4) node reputation. With these components we can document farm to consumer quality claims about a specific batch of product; these claims can be evidenced by other participants within the chain (for example, a laboratory report).
+Each release provides an incremental set of features, culminating in the Beta-1 release, which will provide a production-ready minimal viable product (MVP); our MVP is called the Storyteller Interface (more on that below).
 
 Ongoing throughout the roadmap below are early adopter promotion, real-world data integration services, presentation at conferences, and general EDEN protocol marketing and business development activities. Deliverables and work products from these activities will be documented as part of upcoming detailed project plans.
 
@@ -167,6 +161,11 @@ Valuation of supply chain data will greatly increase as we _associate_ data sema
 ## Maintenance and Upgrade Plans
 
 <!-- Specify your team's long-term plans to maintain this software and upgrade it over time. -->
+The launch of EDEN will generate many new business opportunities in genomics research, ethical data mining, supply chain monitoring & alerting, ethical data promotion, etc. The scope of EDEN is purposefully restrained and limited to that of a 2nd (3rd?) layer protocol (EDEN = Metatron + IPFS + Filecoin + Chainlink). From EDEN, we expect to see many new projects become possible.
+
+EDEN will bring in many new commercial organizations to the IPFS ecosystem. Today, we have IP lawyers, farms, genomic labs, chemical labs, software providers, industry consultants, quality assessors, researchers, medical doctors, and consumers all becoming exposed to IPFS through their involvement with the EDA or the EDEN project.
+
+At the end of this 20 months program, we will have realized and demonstrated the EDEN value proposition for decentralized supply chain management using open source Web3 technologies and a large community of active commercial operators using the network to exchange valuable information about their products. 
 
 # Team
 
@@ -176,40 +175,39 @@ Valuation of supply chain data will greatly increase as we _associate_ data sema
 <!-- - Team Member 2 -->
 <!-- - Team Member 3 -->
 
-Below is a team composed of both industry and technology talent; we believe a team of no more than 10 individuals is ideal for the success of our project.
+Below is a team composed of both industry/business and technology talent; we believe a team of no more than 10 individuals is ideal for the success of our project.
 
-1. Project Manager (Sarah)
-2. Architecture and Ecosystem (Christian)
-3. Software Engineering and Design (David)
-4. Software Development (TBD)
-5. Quality Assurance (Christian)
-6. Industry Analyst (Mitchell)
-7. Early Adopter Support and Process Development (Joanna)
-8. Marketing & Branding (TBD)
-9. Integration Services and Tech Support (Christian)
+1. Project Manager
+2. Architecture and Ecosystem
+3. Software Engineering and Design
+4. Software Development 
+5. Quality Assurance
+6. Industry Analyst 
+7. Early Adopter Support and Process Development
+8. Marketing & Branding 
+9. Integration Services and Tech Support 
 
 ## EDEN Advisor Team
 
 Our advisors are selected to provide thought-leadership in their areas of expertise. A reasonable compensation per professional opinion published is sought for up to 10x publications. Each opinion should be of blog-length.
 
-1. Cannabis Cultivation & Breeding (Reggie)
-2. Ethical Data and IP (Dale & Jeffrey)
-3. Blockchain and Web3 (Elijah)
-4. Supply Chain Management (Evianne)
-5. Medicinal Research (Dr. Janice Knox)
+1. Cannabis Cultivation & Breeding
+2. Ethical Data and Intellectual Property
+3. Blockchain and Web3 Technologies
+4. Supply Chain Management
+5. Medicinal Research
 
 ## Team Member LinkedIn Profiles
 ### Core Team
 |Core Team Member|Role|Linked in Profile|GitHub|
 |:--------:|:--------:|:--------:|:-------:|
-|Christian Saucier|Tech Services & Support|[Linked In](https://www.linkedin.com/in/csaucier/)|[GitHub](https://github.com/Flaxscrip)||TBD|Architecture and Ecosystem|[Linked In]()|[GitHub]()
-|Mitchell Colbert|Industry Analyst|[Linked In](https://www.linkedin.com/in/mitchellrcolbert/)|[GitHub](https://github.com/NeverG0nnaGiveYouUp)|
 |Sarah Schuette|Project Manager|[Linked In](https://www.linkedin.com/in/sarah-schuette/)|[GitHub](https://github.com/Sarah-lee123)|
-|Joanna Berg|BizDev & Early Adopter Support|[Linked In](https://www.linkedin.com/in/joanna-berg-6a82b974/)|[GitHub](https://github.com/joma13)|
-|David|Software Engineering|[Linked In]()|[GitHub](https://github.com/macterra)|
-|TBD|Architecture and Ecosystem|[Linked In]()|[GitHub]()|
+|David McFadzean|Architecture and Ecosystem|[Linked In]()|[GitHub](https://github.com/macterra)|
 |TBD|Software Development|[Linked In]()|[GitHub]()|
 |TBD|Business Quality Analyst|[Linked In]()|[GitHub]()|
+|Christian Saucier|Tech Services & Support|[Linked In](https://www.linkedin.com/in/csaucier/)|[GitHub](https://github.com/Flaxscrip)||TBD|Architecture and Ecosystem|[Linked In]()|[GitHub]()
+|Mitchell Colbert|Industry Analyst|[Linked In](https://www.linkedin.com/in/mitchellrcolbert/)|[GitHub](https://github.com/NeverG0nnaGiveYouUp)|
+|Joanna Berg|BizDev & Early Adopter Support|[Linked In](https://www.linkedin.com/in/joanna-berg-6a82b974/)|[GitHub](https://github.com/joma13)|
 |TBD|Marketing|[Linked In]()|[GitHub]()|
 
 ### Advisor Team
@@ -283,10 +281,18 @@ Dr. Janice Knox is the CEO of the AC Group Inc., Oregon representative of the Do
 <!-- Please describe (in words) your team's relevant experience, and why you think you are the right team to build this project. You can cite your team's prior experience in similar domains, doing similar dev work, individual team members' backgrounds, etc. -->
 
 ## Team code repositories
-
 <!-- Please provide links to your team's prior code repos for similar or related projects. -->
+* https://github.com/cryptotechguru/EDENomicon
+* https://github.com/cryptotechguru/metatron
+* https://github.com/cryptotechguru/tesseract-crypto.io
 
 # Additional Information
 <!-- How did you learn about the Open Grants Program? -->
 <!-- Please provide the best email address for discussing the grant agreement and general next steps. -->
 <!-- Please include any additional information that you think would be useful in helping us to evaluate your proposal. -->
+
+This proposal is a scope expansion and continuation of the Metatron project. We proposed the EDEN scope to Outlier Ventures earlier this year; our project was among the finalists and we were encouraged by Blake Lewinsky to prepare a new proposal for the Filecoin Foundation.
+
+We've been grateful and have already benefited greatly from the Filecoin Foundation's funding of Metatron. The EDEN Proposal will take this technology and apply it to the real world with a group of engaged industry actors. 
+
+Thank you for your considerations. We remain available to answer any questions you may have.
