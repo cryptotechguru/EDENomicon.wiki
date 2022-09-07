@@ -84,7 +84,7 @@ Each release provides value to our targeted user-base. With each release, we wil
 
 ![REV_EDEN Protocol Story Brain - Page 1](https://user-images.githubusercontent.com/106538940/188011882-3ce061d9-a86e-4b18-ac9e-d971cc55d9b9.jpeg)
 
-[(click here for an animated video version)](https://library.edenprotocol.io/ipfs/QmdWkNP7M17afY89tFxqBRGcwnX6XVqR4utVrFUxrcBubC?filename=EDEN%20Story%20Diagram.mov)
+[(click here for an animated video version)](https://library.edenprotocol.io/ipfs/bafybeiailre22ke7ixo43xgmtk5l37snbnqzwzhttkkeufhrmf7grd2hsq?filename=REV_EDEN%20Story%20Movie%202022.mp4)
 
 
 [(click here for an interactive chart)](https://lucid.app/lucidchart/96a2666b-9129-4822-a0a3-430611055c7e/view?page=0_0&invitationId=inv_7a8c0dcd-7ef0-40b1-ab45-08865d4ef069#)
