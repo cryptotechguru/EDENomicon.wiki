@@ -235,18 +235,49 @@ Our advisors are selected to provide thought-leadership in their areas of expert
 <!-- Please link to your team's website here (make sure it's `https`) -->
 
 ## Relevant Experience
+### Core Team
 
-### Christian Saucier
+#### Christian Saucier
+Christian Saucier is founder and principal consultant at cryptotech.guru. He brings over two decades of global consulting experience and a network of expert resources to help communities, organizations, and industries manage the disruptive potential of P2P technology. Christian’s solutions have been featured at global institutions including MIT, Columbia, Bloomberg, RT, Forbes, and numerous public media outlets.
 
-### Mitchell Colbert
+Christian’s experience in ag-tech and IOT includes collaboration with scientists from UC Davis, UMass Amherst, and WSU; direct engagement with regulators, farmers, consumer brands, and distributors to create new revenue opportunities using data tokenization strategies.
 
-### Sarah Schuette, COO/CIO
+#### Mitchell Colbert
+Before becoming the executive director of the EDA, Mitchell ran his own lobbying firm, Full Spectrum Strategy, where he advocated in California, Colorado, and Canada for cannabis waste (specifically vape waste) to be easier to recycle. His efforts resulted in regulatory and statutory changes in Colorado which allow for legal cannabis consumer waste recycling for the first time since legalization. Now, as Head of Social and Environmenal Impact for Vessel, Mitchell continues to advocate for vape recycling around the US. 
+
+Mitchell cut his teeth in the cannabis industry working at Harborside for half a decade before becoming a senior consultant and communications lead for Pistil + Stigma. He is a longtime activist and has been a regional director for two campaigns to legalize cannabis in California, including 2010’s Proposition 19 which failed to pass but kickstarted the modern wave of cannabis legalization around the US. Mitchell is a prolific journalist with over a hundred articles in over a dozen outlets, and is a published cannabis researcher who has studied medical cannabis recommending doctors in California. As a drug policy researcher and a writer, Mitchell has extensively researched The Silk Road and is very familiar with Bitcoin and the myriad of other cryptocurrencies and blockchain technologies out there.
+
+#### Sarah Schuette, COO/CIO
 Co-Founder of Dirty Business Soil Consulting & Analysis (Est. 2012), which provides soil analytical services and agronomic consulting support for pest and disease management, fertilizer applications, and other best agricultural practices. Over a decade working in cannabis agriculture both pre- and post-regulatory landscapes. Experience with IP development for domestic and international cannabis start-ups. Supporting compliant standardized operations through custom database design and implementation. Merging cannabis, science, and technology to run a modern business.
 
-### Joanna Berg, CEO/CFO
+#### Joanna Berg, CEO/CFO
 Co-Founder of Dirty Business Soil Consulting & Analysis (Est. 2012), which provides soil analytical services and agronomic consulting support for pest and disease management, fertilizer applications, and other best agricultural practices. Over a decade working in cannabis agriculture both pre- and post-regulatory landscapes. Experience with IP development for domestic and international cannabis start-ups. Supporting compliant standardized operations through custom database design and implementation. Merging cannabis, science, and technology to run a modern business.
 
-### David
+#### David
+
+
+### Advisor Team
+
+#### Reggie Weedman
+Reggie Weedman has explored the wide diversity of the Cannabis plant throughout latitudes and longitudes, elevations, soil types and seasons. Reggie likes to help people reach their goals by participating in the ever evolving and plastic nature of this plant through breeding. He supports the vision of the EDA and sees major utility in the EDEN empowering parties to make the most of their data streams.
+
+#### Dale Hunt
+Dr. Dale Hunt is a plant scientist, Cannabis lawyer, and registered U.S. patent attorney with over 20 years of experience protecting plant varieties in the United States and throughout the world. Dale is the founder of [Plant & Planet Law Firm](https://plantandplanet.com/), an Intellectual Property Law practice, where he provides guidance and expertise on patents and IP matters, and aids clients in establishing IP protection for their legal marijuana cultivars, products and businesses.  Before he began working in the legal Cannabis industry, Dale worked with other clients in Agriculture, Water Purification, Alternative Energies, Biotechnology, Medicine, Manufacturing Processes, and Natural Formulations, and he has helped many of his clients commercialize their IP, products and plant varieties in over 30 countries.  Through Plant & Planet Law Firm he and his team continue to service these clients in addition to their Cannabis clients.  Dale has degrees in botany (BS), plant genetics (MS) molecular & cellular biology (PhD), and law (JD).
+
+Dale is also the founder and CEO of [Breeder’s Best](https://breedersbest.com/), a startup company created to help independent Cannabis breeders protect their work and bring it to patients and markets worldwide.
+
+#### Jeffrey Hamilton
+Focusing on the cannabis industry, Jeff Hamilton counsels companies of all sizes, from startups to publicly traded corporations, in a broad range of transactional matters. As a practitioner, Jeff is a generalist by design. His law practice includes mergers and acquisitions, equity and debt offerings, venture capital financings and day-to-day business management, such as fund and joint venture formation, commercial agreements, corporate governance and regulated industry reporting compliance. Jeff leads Farella Braun + Martel LLP’s Cannabis Practice, and was recognized in Chambers USA’s 2020 edition (Cannabis Law: Western United States). Jeff sits on the Executive Committee of the San Francisco Bar Association’s Cannabis Law Section, and the National Cannabis Industry Association’s Cultivation Committee.
+
+#### Evianne
+Eviane has been on a plant guided path for over 17 years. Herbalist, farmer and teacher she loves to share the wisdom of our plant allies. Her work is focused around environmental stewardship, biologically driven growing practices, and creating a nurturing and empowering work environment. She has extensive experience in the legal Cannabis industry and currently manages Ebb and Flow Farm and Cascade Hemp Collective Inc., and also consults in the field. Ebb and Flow Farm in beautiful southern Oregon has won numerous awards for their Cannabis including first place at the 2018 and 2019 Cultivation Classic for Best Type 2 outdoor and most Credible Cultivar and multiple awards at the Terpene Cup. Eviane carries a Permaculture Design Certification.  She has forged a deep connection with the land, owning an 82 acre farm homestead for over a decade, and developing a neighboring 600 acre hot springs project.
+
+#### Dr. Janice Knox
+Dr. Janice Knox spent 32 years as a board-certified anesthesiologist before becoming an Endocannabinologist and Cannabinology specialist. As a cofounder of the American Cannabionoid Clinics, Dr. Janice feels that it’s important to voice how important it is to understand the pharmacology of cannabis and it’s application to the intricate physiology of the endocannabinoid system and the greater endocannabinodome. 
+
+Dr. Janice Knox is the CEO of the AC Group Inc., Oregon representative of the Doctors for Cannabis Regulation, a board director for the American Academy of Cannabinoid Medicine and Association, medical advisor to Hemptown USA, a medical advisory board member of PRA Global, medical advisory board member of Greenway DNA, CEO of ADVENT Academy, CEO Doctors Knox, Inc and AC group.
+
+#### Elijah Spina
 
 
 <!-- Please describe (in words) your team's relevant experience, and why you think you are the right team to build this project. You can cite your team's prior experience in similar domains, doing similar dev work, individual team members' backgrounds, etc. -->
