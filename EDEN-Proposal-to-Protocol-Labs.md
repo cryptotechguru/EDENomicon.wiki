@@ -182,10 +182,10 @@ Below is a team composed of both industry and technology talent; we believe a te
 2. Architecture and Ecosystem (Christian)
 3. Software Engineering and Design (David)
 4. Software Development (TBD)
-5. Quality Assurance (TBD)
+5. Quality Assurance (Christian)
 6. Industry Analyst (Mitchell)
-7. Early Adopter Support (Joanna)
-8. Marketing & Business Development (TBD)
+7. Early Adopter Support and Process Development (Joanna)
+8. Marketing & Branding (TBD)
 9. Integration Services and Tech Support (Christian)
 
 ## EDEN Advisor Team
