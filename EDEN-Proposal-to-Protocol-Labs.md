@@ -252,7 +252,7 @@ Co-Founder of Dirty Business Soil Consulting & Analysis (Est. 2012), which provi
 Co-Founder of Dirty Business Soil Consulting & Analysis (Est. 2012), which provides soil analytical services and agronomic consulting support for pest and disease management, fertilizer applications, and other best agricultural practices. Over a decade working in cannabis agriculture both pre- and post-regulatory landscapes. Experience with IP development for domestic and international cannabis start-ups. Supporting compliant standardized operations through custom database design and implementation. Merging cannabis, science, and technology to run a modern business.
 
 #### David
-
+David is a principal architect at cryptotech.guru, bringing over three decades of software engineering experience across multiple industries including medical imaging, surgical robotics, artificial intelligence, blockchain and web3. He is the inventor of the Nomicon software development life cycle process and the Metatron version authorization system.
 
 ### Advisor Team
 
