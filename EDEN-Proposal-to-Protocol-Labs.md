@@ -276,7 +276,9 @@ Dr. Janice Knox spent 32 years as a board-certified anesthesiologist before beco
 Dr. Janice Knox is the CEO of the AC Group Inc., Oregon representative of the Doctors for Cannabis Regulation, a board director for the American Academy of Cannabinoid Medicine and Association, medical advisor to Hemptown USA, a medical advisory board member of PRA Global, medical advisory board member of Greenway DNA, CEO of ADVENT Academy, CEO Doctors Knox, Inc and AC group.
 
 #### Elijah Spina
+Elijah has participated as an active voting member in a range of DAOs across the Ethereum and Near Protocol ecosystems. He was nominated as an L2 in BanklessDAO, received grant funding from Near Foundation and Ocean DAO, and was on the core event team for DAO Denver 2022 and DAOPlanet.NYC 2022.
 
+Elijah is currently Lead Community Manager for MedDAO, core contributor and multi-sig member of DAO Planet, Marketing WorkGroup Lead for Crypto Sapiens, host of the DeScientralized podcast series, and serves as founder and core contributor at Cannabis Genome DAO. Elijah is an early tester for decentralized data marketplace, peer-review, and publication platforms including Ocean Protocol, Weavechain, DeSci Labs Nodes, Data Union, and Re-public DAO. Elijah is also one of six founding members of the DeSci Coalition within the web3 political action DAO Lobby3 championed by presidential candidate Andrew Yang.
 
 <!-- Please describe (in words) your team's relevant experience, and why you think you are the right team to build this project. You can cite your team's prior experience in similar domains, doing similar dev work, individual team members' backgrounds, etc. -->
 
