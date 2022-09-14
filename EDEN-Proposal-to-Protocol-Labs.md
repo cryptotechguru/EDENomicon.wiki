@@ -151,11 +151,11 @@ Valuation of supply chain data will greatly increase as we _associate_ data sema
 
 <!--Sum up the total requested budget across all milestones, and include that figure here. Also, please include a budget breakdown to specify how you are planning to spend these funds. -->
 
-### EDEN Roadmap Cost Model - Summary Page
+### EDEN Roadmap Cost Model
 
 <img width="1024" alt="EDEN 20-Month Roadmap Cost Model" src="https://library.edenprotocol.io/ipfs/QmZVepHwC6zLBJVU37xQyrTZ7GSRH4fhzXviSraxkwSzCx?filename=filecoin-proposal-budget.v.1.png">
 
-### EDEN 20 Month Resource cost breakdown
+### Resource cost breakdown
 
 <img width="1024" alt="EDEN 20 Month Resource cost breakdown" src="https://library.edenprotocol.io/ipfs/QmZ9yvCKZLyLCqRSycFZ2P13G95Q4auTJrjr2bAJu4bvgN?filename=filecoin-proposal-resources.v.1.png">
 
