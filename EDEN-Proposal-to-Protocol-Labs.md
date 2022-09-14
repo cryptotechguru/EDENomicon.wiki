@@ -113,14 +113,14 @@ This 5-month long Epic will provide an operational implementation of all protoco
 
 Data protection is an important first step towards the realization of EDEN. Supply chain data producers are typically reluctant to "share" product data because of the fear of losing control of the information. The EDEN Data Protection release enables a user to digitally claim _authorship right_ over a specific document and its future revisions.
 
-<img width="655" alt="EDEN 20-Month Roadmap -Alpha I" src="https://library.edenprotocol.io/ipfs/Qmei1Fgq68QrW9HaomB2wMsG5NbFmkVg9acAXVBeVbqYjv?filename=filecoin-proposal-alpha1.png">
+<img width="1024" alt="EDEN 20-Month Roadmap -Alpha I" src="https://library.edenprotocol.io/ipfs/Qmei1Fgq68QrW9HaomB2wMsG5NbFmkVg9acAXVBeVbqYjv?filename=filecoin-proposal-alpha1.png">
 
 #### Data Package (Release Alpha-II) 
 Following the Alpha-I release, we now aim to make the protected data available to others. This 5-months long Epic will provide an operational implementation of all protocols required for users to _package data_ in non-fungible tokens (NFT) recognizable on other networks and/or to _catalog data_ in a *ChainLink* Oracle for consumption by 3rd party systems.
 
 Note that the Data Package functionality could become much more complex in future releases. Our initial NFTs will provide basic "data envelope" functionality (ie: public meta-data with private content only visible to key-holder).
 
-<img width="655" alt="EDEN 20-Month Roadmap - Alpha II" src="https://library.edenprotocol.io/ipfs/QmNiEHdfNGgb7jcyHRuWUFNnx766ifCu5pTWyA3znKQSGE?filename=filecoin-proposal-alpha2.png">
+<img width="1024" alt="EDEN 20-Month Roadmap - Alpha II" src="https://library.edenprotocol.io/ipfs/QmNiEHdfNGgb7jcyHRuWUFNnx766ifCu5pTWyA3znKQSGE?filename=filecoin-proposal-alpha2.png">
 
 #### Authorship Transfer (Release Alpha-III)
 
@@ -130,7 +130,7 @@ _Authorship rights_ transfers control of future amendments or retraction of the 
 
 In the current Metatron implementation, transfer of authorship rights is done on the _Tesseract_ blockchain. This Epic will require integration with the *Filecoin* blockchain. This will continue to deepen our integration with the vast IPFS + ChainLink + Filecoin ecosystem.
 
-<img width="655" alt="EDEN 20-Month Roadmap - Alpha III" src="https://library.edenprotocol.io/ipfs/QmWEwsHhkr34wfy9FTHuSdCRc5CEGb383WShG89RuwY8Go?filename=filecoin-proposal-alpha3.png">
+<img width="1024" alt="EDEN 20-Month Roadmap - Alpha III" src="https://library.edenprotocol.io/ipfs/QmWEwsHhkr34wfy9FTHuSdCRc5CEGb383WShG89RuwY8Go?filename=filecoin-proposal-alpha3.png">
 
 #### Storyteller MVP (Release Beta-1)
 
@@ -143,7 +143,7 @@ The storyteller functionality will require the creation of three new semanticall
 
 Valuation of supply chain data will greatly increase as we _associate_ data semantically with other claims, evidence, and stories. These data types will facilitate "linking together" our evidenced product stories for consumers, regulators, business partners, etc.
 
-<img width="653" alt="EDEN 20-Month Roadmap - Beta I" src="https://library.edenprotocol.io/ipfs/QmTN7LwUZJAtfypJiT5F3aDAuGAdj7C7tcJgCBsaoWGJAj?filename=filecoin-proposal-beta1.png">
+<img width="1024" alt="EDEN 20-Month Roadmap - Beta I" src="https://library.edenprotocol.io/ipfs/QmTN7LwUZJAtfypJiT5F3aDAuGAdj7C7tcJgCBsaoWGJAj?filename=filecoin-proposal-beta1.png">
 
 ## Total Budget Requested
 
@@ -151,11 +151,11 @@ Valuation of supply chain data will greatly increase as we _associate_ data sema
 
 ### EDEN Roadmap Cost Model - Summary Page
 
-<img width="886" alt="EDEN 20-Month Roadmap Cost Model" src="https://library.edenprotocol.io/ipfs/QmZVepHwC6zLBJVU37xQyrTZ7GSRH4fhzXviSraxkwSzCx?filename=filecoin-proposal-budget.v.1.png">
+<img width="1024" alt="EDEN 20-Month Roadmap Cost Model" src="https://library.edenprotocol.io/ipfs/QmZVepHwC6zLBJVU37xQyrTZ7GSRH4fhzXviSraxkwSzCx?filename=filecoin-proposal-budget.v.1.png">
 
 ### EDEN 20 Month Resource cost breakdown
 
-<img width="1389" alt="EDEN 20 Month Resource cost breakdown" src="https://library.edenprotocol.io/ipfs/QmZ9yvCKZLyLCqRSycFZ2P13G95Q4auTJrjr2bAJu4bvgN?filename=filecoin-proposal-resources.v.1.png">
+<img width="1024" alt="EDEN 20 Month Resource cost breakdown" src="https://library.edenprotocol.io/ipfs/QmZ9yvCKZLyLCqRSycFZ2P13G95Q4auTJrjr2bAJu4bvgN?filename=filecoin-proposal-resources.v.1.png">
 
 
 ## Maintenance and Upgrade Plans
