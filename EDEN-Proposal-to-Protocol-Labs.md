@@ -105,7 +105,9 @@ Each release provides an incremental set of features, culminating in the Beta-1 
 
 Ongoing throughout the roadmap below are early adopter promotion, real-world data integration services, presentation at conferences, and general EDEN protocol marketing and business development activities. Deliverables and work products from these activities will be documented as part of upcoming detailed project plans.
 
-The roadmap lists specific major deliverables for each work-sprint as requested by the Filecoin Foundation for financing planning and funds release purposes.
+The roadmap lists specific major deliverables for each work-sprint as requested by the Filecoin Foundation for financing planning and funds release purposes. 
+
+[Download the Roadmap](https://library.edenprotocol.io/ipfs/QmUNQQm8rUAf3NJnFNFyoEorKdbLxRESDb2Ay2WYcnghXg?filename=2022%20Filecoin%20Proposal%20-%20EDEN%20Costs.ods) in Libreoffice spreadsheet format.
 
 ### The 4 Milestones of the EDEN Protocol
 #### Data Protection: (Release Alpha-I) 
