@@ -1,14 +1,14 @@
 # Open Grant Proposal
 
-**Name of Project:** `Ethical Data Exchange Network Development`
+**Name of Project:** `EDEN: The Ethical Data Exchange Network`
 
-**Proposal Category:** Choose one of `core-dev`, `app-dev`, `devtools-libraries`, `integration-adoption` , `technical-design`, `docs` , `community` , `metaverse` , `research` , `green`  Learn what these categories are here: https://github.com/filecoin-project/devgrants/tree/master/open-grants#readme
+**Proposal Category:** `integration-adoption` 
 
-**Proposer:** `replace with your GitHub username`
+**Proposer:** `flaxscrip & team (listed below)`
 
-**(Optional) Technical Sponsor:** `If you have previously discussed this project with a member of the IPFS or Filecoin project teams and they have agreed to be a technical sponsor, include their name and/or github handle here`
+**(Optional) Technical Sponsor:** `Blake Lewinsky, OutlierVentures.io`
 
-**Do you agree to open source all work you do on behalf of this RFP and dual-license under MIT, APACHE2, or GPL licenses?:** Please respond with either "Yes" or "No"
+**Do you agree to open source all work you do on behalf of this RFP and dual-license under MIT, APACHE2, or GPL licenses?:** `yes: MIT`
 
 # Project Description
 <!-- Please describe exactly what you are planning to build. Make sure to include the following: -->
