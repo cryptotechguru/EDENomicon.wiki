@@ -114,7 +114,7 @@ Each release provides value to our targeted user-base. With each release, we wil
 
 [(click here for an interactive chart)](https://lucid.app/lucidchart/96a2666b-9129-4822-a0a3-430611055c7e/view?page=0_0&invitationId=inv_7a8c0dcd-7ef0-40b1-ab45-08865d4ef069#)
 
-## [Development Roadmap](https://github.com/cryptotechguru/EDENomicon/wiki/EDEN-20-Months-Roadmap)
+## Development Roadmap
 <!-- Please break up your development work into a clear set of milestones. This section needs to be very detailed (will vary on the project, but aim for around 2 pages for this section). -->
 
 <!-- For each milestone, please describe: -->
