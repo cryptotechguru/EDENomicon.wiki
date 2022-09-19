@@ -17,13 +17,19 @@
 
 <!-- This section should be 2-3 paragraphs long. -->
 
-EDEN is a blockchain-secured exchange protocol that enables tokenized data interchange between supply chain systems and participants creating a platform for decentralized supply chain management (D-SCM). Our initial functionality is targeted at securing, cataloging, and exchanging data about a product as it evolves through its supply chain. We are working with the Ethical Data Alliance (EDA), a 501c3 educational non-profit composed of dozens of active commercial operations and ancillary businesses working with natural products who are helping us define meaningful requirements and roadmaps. All Natural Product supply chains have three common features relevant to EDEN such as: 1) relying on a typically decentralized production class [farmers], 2) a final processed product ranging from raw biomaterial to a purified and/or reformulated extract, and 3) all material can be traced back to the original source. 
+EDEN is a blockchain-secured exchange protocol that enables tokenized data interchange between supply chain systems and participants creating a platform for **decentralized supply chain management (D-SCM)**. 
+
+Our initial functionality is targeted at securing, cataloging, and exchanging data about a product as it evolves through its supply chain. We are working with the Ethical Data Alliance (EDA), a 501c3 educational non-profit composed of dozens of active commercial operations and ancillary businesses working with natural products who are helping us define meaningful requirements and roadmaps. 
+
+All Natural Product supply chains have three common features relevant to EDEN such as: 1) relying on a typically decentralized production class [farmers], 2) a final processed product ranging from raw biomaterial to a purified and/or reformulated extract, and 3) all material can be traced back to the original source. 
 
 The "[I, Pencil](https://www.youtube.com/watch?v=IYO3tOqDISE)" story by Leonard Read beautifully explains that supply chains are chaotic systems; no one is in control of a supply chain. Over the last few years, global supply chains have been irreparably disrupted. D-SCM is needed for the same reasons as decentralized money and finance. Ethical Data is a new area of global research and development which will provide much needed guidance against the abuses of Big Data. Ethical Big Data is possible, but it will need to reward and respect each individual data generator.
 
-EDEN is a much needed data network where the quality and provenance of any agricultural product could be documented. While our initial focus is with natural products, primarily cannabis and hemp, this pilot is a proof of concept to show that the EDEN can track any supply chain. 
+**EDEN is a much needed data network where the quality and provenance of any agricultural product could be documented.** 
 
-The cannabis and hemp industries are heavily regulated and have complex supply chains with final products including medicinal compounds, food, industrial products, hempcrete, biofuels, and thousands of other products. EDEN benefits from this complexity and as a result, we will have a very robust protocol for web3 supply chain management. We are connecting, perhaps for the first time, an immense web of data about our products. Today, this data remains hidden in private databases. Tomorrow, everyone will want to publish how they added value to a product. 
+While our initial focus is with natural products, primarily cannabis and hemp, this pilot is a proof of concept to show that the EDEN can track any supply chain. 
+
+Agricultural products have complex supply chains with final products including medicinal compounds, food, industrial products, hempcrete, biofuels, and thousands of other products. EDEN benefits from this complexity and as a result, we will have a very robust protocol for web3 supply chain management. We are connecting, perhaps for the first time, an immense web of data about our products. Today, this data remains hidden in private databases. Tomorrow, everyone will want to publish how they added value to a product. 
 
 ## Value
 <!-- Please describe in more detail why this proposal is valuable for the Filecoin ecosystem. Answer the following questions: -->
@@ -34,11 +40,15 @@ The cannabis and hemp industries are heavily regulated and have complex supply c
 <!-- This section should be 1-3 paragraphs long. -->
 
 ### BENEFITS OF DOING THIS RIGHT
+
 1. We are building a decentralized public data commons that will level the playing field and create a path to equitable data sales and sharing as opposed to current predatory “Big Data” models. The EDEN is a place where businesses can compete and farmers can leverage their assets. This disruptive technology, once at maturity, will enable a future where supply chain data producers are recognized, respected, and rewarded for sharing information and collaborating with one another.
-2. Cannabis ventures can be risky and investors are worried about not maximizing their ROI. EDEN will allow investors to be profitable and for more investors to invest their money into cannabis endeavors by smoothing out the supply chain through blockchain and Web3 tech. We have the opportunity to develop a supply chain that does not already exist. Instead of changing an old and broken system, we get to design and build a robust supply chain solution based on blockchain and Web3 technologies that can be applied to all biological supply chains, including food, both locally and globally. 
+
+2. EDEN will facilitate the flow of information across the supply chain through blockchain and Web3 tech. Instead of changing an old and broken system, we are designing and building a robust supply chain solution based on blockchain and Web3 technologies that can be applied to all biological supply chains, including food, both locally and globally. 
+
 3. The EDEN will make transactions less costly and increase profitability by streamlining data exchange process, facilitate data valuation, and differentiate better-farmed products for consumers. This will even the playing field and allow more people to participate in a healthy and profitable industry. In the long term, research using data on the EDEN can be used to help develop industry-wide standards. The EDEN is not only going to benefit the cannabis industry, but hemp, mushrooms, and other biological entheogens as well. Once this pilot is successfully completed, our findings can be applied to multiple alternative agriculture industries as well as mainstream agriculture.
 
 #### Real-world problems where EDEN can provide value: 
+
 1. Verifying lab CoA results to prevent fraudulent/inaccurate results from being passed off as accurate.
 2. Quantifying sustainability efforts through verifying environmental best practices.
 3. Help protect small growers' genetics using the blockchain to establish prior art.
@@ -46,6 +56,27 @@ The cannabis and hemp industries are heavily regulated and have complex supply c
 5. Research in new plant medicines, industrial products, and genomics understanding. 
 6. Peer-to-peer equity among the network participants and collaborators.
 7. Elevate seed to sale tracking where current Cannabis Tracking Systems lack.
+
+#### Real-world commencial entities generating data for EDEN
+
+The organizations listed below are all currently actively involved in EDEN Pilot activities. Each of these commercial operators generate data that will be captured on a multiplicity of IPFS clusters, ideally each organization will host their own EDEN node. This is just our initial list of participants; we expect numerous new participants as we publicize the results and benefits of inter-connecting supply chain data using the EDEN protocol.
+
+1. DBS Agricultural Consulting & Analysis - Consultants
+2. Earthscout - IOT and Environmental Sensing tools
+3. Imperial Analytics - Agricultural Testing Lab
+4. Leafworks - Agricultural Genomics Lab
+5. Canndor - Agricultural Genomics Lab
+6. Canna Country Farm - Farm Data and Seeds Genetics
+7. Canopyright - Legal Agricultural Product IP Protection 
+8. Sun + Earth Certified - Organic Certification and Agricultural Best Practices
+9. Cannabis Genome DAO - Product Genomics Database
+10. Big Tree Grading - Product Quality Certification
+11. QualSCORE - Consumer Feedback Data Capture and Quality Scoring
+12. AlleleGroup - Data Tokenization and Smart Contracts
+13. Plant & Planet Law Firm - IP Protection
+14. Chroma Signet - Product Traceability and History
+
+Additional organizations will join our group as the Ethical Data Alliance continues to promote the value of EDEN. Current affiliates to the EDA are listed here: https://ethicaldata.net/about-us/governance/
 
 ### RISKS OF NOT GETTING IT RIGHT
 1. The current supply chain in this industry is fragmented and messy because it is a new supply chain in this world. While supply chains are functioning for many other agricultural and manufacturing industries, ours is unique and has yet to be developed. If we do not create something that works, then we will continue to flail and lose time, money, and resources.
@@ -96,6 +127,15 @@ Each release provides value to our targeted user-base. With each release, we wil
 ### Planning the Ethical Data Exchange Network
 
 This is a roadmap that contains a list of deliverables spread over a period of 20 months. Each month-long sprint will have a specific set of deliverables and will engage a team of up to 9-10 individuals forming the project's core team.
+
+#### The Project in numbers
+| Project Duration: | 20 months |
+| Number of Releases: | 4 releases |
+| Releases Duration: | 5 months / release | 
+| Sprint Duration: | 1 month sprints | 
+| Number of Resources: | 9 core team members|
+| Total Technology Spend: | $1.7M (61%) | 
+| Total Business Dev Spend: | $1.1M (39%) |
 
 Each core team members will be expected to have 20+ hours of availability / week, with the majority of members operating at 35 hours / week.
 
@@ -296,6 +336,8 @@ Elijah is currently Lead Community Manager for MedDAO, core contributor and mult
 <!-- Please include any additional information that you think would be useful in helping us to evaluate your proposal. -->
 
 This proposal is a scope expansion and continuation of the Metatron project. We proposed the EDEN scope to Outlier Ventures earlier this year; our project was among the finalists and we were encouraged by Blake Lewinsky to prepare a new proposal for the Filecoin Foundation.
+
+We acknowledge that this is a significant scope and budget. We are very flexible and look forward to discussions with the Filecoin Foundation on identifying possible additional sources of financial support. We are open to the possibility of establishing a development corporation to facilitate the development and promotion of the EDEN network.
 
 We've been grateful and have already benefited greatly from the Filecoin Foundation's funding of Metatron. The EDEN Proposal will take this technology and apply it to the real world with a group of engaged industry actors. 
 
