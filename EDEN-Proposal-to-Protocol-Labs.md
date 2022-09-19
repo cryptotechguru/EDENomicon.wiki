@@ -129,6 +129,8 @@ Each release provides value to our targeted user-base. With each release, we wil
 This is a roadmap that contains a list of deliverables spread over a period of 20 months. Each month-long sprint will have a specific set of deliverables and will engage a team of up to 9-10 individuals forming the project's core team.
 
 #### The Project in numbers
+| Project Metric | Metric Value | 
+| --- | --- |
 | Project Duration: | 20 months |
 | Number of Releases: | 4 releases |
 | Releases Duration: | 5 months / release | 
